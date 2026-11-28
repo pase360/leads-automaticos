@@ -2238,3 +2238,113 @@ k:osmedica obra social de los medicos|gral. simon bolivar 362, x5000jzh cordoba,
 t:53323333
 k:espacios para crecer - asociacion civil|madre sacramento 1850, x5014 cordoba, argentina
 t:17536322
+k:pintamix pintureria|jose cortez y fernandez 155, x5000 cordoba, argentina
+t:18058636
+k:la pintureria|av. gral. mosconi 671, x5001 cordoba, argentina
+t:12026015
+k:rotiseria mary.|sarmiento 582, x5149 saldan, cordoba, argentina
+t:17592901
+k:betos paseo|e. bodereau 7571 loc 1220, x5147 cordoba, argentina
+t:18763815
+k:ahumados*arepas &lomos|agua sacha 8967, x5147 cordoba, argentina
+t:17899771
+k:rotiseria san nicolas|lino eneas spilimbergo 4211, x5009 cordoba, argentina
+t:16580404
+k:pinarcis|rn197 2516, b1646 san fernando, provincia de buenos aires, argentina
+t:56196331
+m:ventas@pinarcis.com.ar
+k:muebo muebles|rivadavia 2250, b1646fjn san fernando, provincia de buenos aires, argentina
+t:36125730
+m:hola@muebo.com.ar
+k:js muebles disenos en pino srl|las heras 2428, b1646 san fernando, provincia de buenos aires, argentina
+t:32842382
+m:info@jsfabricademuebles.com.ar
+k:sarmientomuebles|sarmiento 1743, b1646 san fernando, provincia de buenos aires, argentina
+t:50249602
+k:bend | restaurant | platos y vinos|francisco n de laprida 78, x5000 cordoba, argentina
+t:18624734
+m:info@bend.com.ar
+k:delicias de oriente|jose garibaldi 872, x5004ctd cordoba, argentina
+t:17629733
+k:strega (gral paz)|av. patria 1489, x5000 cordoba, argentina
+t:18571111
+k:perico on fire|av. patria 183, x5004 cordoba, argentina
+t:16576213
+k:centro optico ferreyra|jose maria bedoya 627, x5000gum cordoba, argentina
+t:16523955
+k:lutz ferrando - patio olmos|patio olmos centro, av. velez sarsfield 361 piso 1 local 101, x5000jjd cordoba, argentina
+t:16313959
+k:optica brera cordoba|av. colon 6051, x5806elb cordoba, argentina
+t:13472330
+k:optica eduardo elvira suc.caseros|caseros 655, x5000ahm cordoba, argentina
+t:17652376
+k:taller mecanico serradell|nicolas avellaneda 2364, x5000 cordoba, argentina
+t:18500184
+k:taller mecanico sergio barrionuevo|x5019 cordoba, argentina
+t:17888638
+k:central mecanica|av. del trabajo 857, x5000 cordoba, argentina
+t:16253739
+k:mecanica ariel|san jeronimo 5433, x5006 cordoba, argentina
+t:17349114
+k:la josefina - tienda de carnes|av. recta martinolli 5902, x5000 hxv, cordoba, argentina
+t:17610083
+k:don chacho - tienda de carnes|german vagni 7230, x5021hxa cordoba, argentina
+t:18621180
+k:black bull|av. carlos f. gauss 5780, x5021 fgy, cordoba, argentina
+t:14088812
+k:frigorifico ruedo|av. recta martinolli 7540, x5021 cordoba, argentina
+t:17917732
+k:mi vet - veterinaria, petshop y peluqueria canina|buenos aires 1130, x5000 cordoba, argentina
+t:18645311
+m:mivetcardeilhac@gmail.com
+k:clinica veterinaria planeta animal|av. 24 de septiembre 1336, x5004 ftn, cordoba, argentina
+t:13511984
+m:info@veterinariacordoba.com.ar
+k:clinica veterinaria jaguel sa|av. juan b justo 3680, x5000 cordoba, argentina
+t:16008429
+k:clinicas veterinarias eva inguerman sucursal nueva cordoba|obispo trejo 629, x5000 cordoba, argentina
+t:16438888
+k:rotiseria san antonio|san antonio km 8 1/2, x5000 cordoba, argentina
+t:13883710
+k:rotiseria manolito|av. gdor. eufrasio loza 228, x5004coe cordoba, argentina
+t:13665317
+k:sampaka|galeria rex, av. gral. paz 174 loc 32, x5022 cordoba, argentina
+t:15297987
+m:sampakarex@gmail.com
+k:lto | mayoristas y fabricantes de ropa|corrientes 181, x5000 cordoba, argentina
+t:16178482
+m:ventas@lto.com.ar
+k:kriminal clothing|av. tronador 2378, x5000 cordoba, argentina
+t:12711100
+m:kriminalclothing.arg@gmail.com
+k:crisanta jeans|av. fuerza aerea argentina 2083, x5000 cordoba, argentina
+t:16161067
+k:sorocabana|san jeronimo 111, x5000agc cordoba, argentina
+t:18119562
+k:meraki|av. fuerza aerea argentina 2831, x5010 cordoba, argentina
+t:16155734
+m:shei_haedo@outlook.es
+k:fiorani free shop - sucursal paseo rivera|av bodereau 7571 esq. ricardo rojas paseo rivera lc 360 bovilla rivera indarte, x5018 cordoba, argentina
+t:14595066
+k:sandra marzzan - distribuidora oficial cordoba|gal. comercial, san martin 70 1er piso of. 51, x5022 cordoba, argentina
+t:18083329
+k:perfumeria sascha|centro, gral. alvear 516, x5000eyb cordoba, argentina
+t:18169896
+k:floreria del centro, 25 de mayo|25 de mayo 397, x5019ehh cordoba, argentina
+t:17441999
+k:las moras – bodegon|av. rafael nunez 4580, x5009cfz cordoba, argentina
+t:16423155
+k:el atajo|nicanor carranza 3408, x5009ajb cordoba, argentina
+t:16207882
+k:goulu|av. rafael nunez 4308, x5009cfx cordoba, argentina
+m:info@goulu.com.ar
+k:actbc|augusto lopez 1300-1398, x5000 cordoba, argentina
+t:18101056
+k:asociacion de magistrados y funcionarios judiciales de la provincia de cordoba|belgrano 224, x5000jqf cordoba, argentina
+m:magistra@magistracor.org.ar
+k:colegio medico veterinario de la provincia de cordoba|lima 1351, x5004 fqq, cordoba, argentina
+m:administracion@covetcba.com.ar
+k:colegio de psicologos de la provincia de cordoba|ovidio lagos 163, x5004 cordoba, argentina
+t:12015839
+k:colegio profesional de constructores universitarios|gral. lavalleja 838 cofico, x5000kkd cordoba, argentina
+m:ctcu_838@hotmail.com
