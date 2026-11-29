@@ -2348,3 +2348,109 @@ k:colegio de psicologos de la provincia de cordoba|ovidio lagos 163, x5004 cordo
 t:12015839
 k:colegio profesional de constructores universitarios|gral. lavalleja 838 cofico, x5000kkd cordoba, argentina
 m:ctcu_838@hotmail.com
+k:optica spacio visual|mariano max, dr. arturo capdevila 1851 loc 20, x5012cjm cordoba, argentina
+t:17518882
+k:planet – gafas optica|libertad 1051, x5000 cordoba, argentina
+t:12641515
+k:optica pisano|jose antonio de sucre 111, x5000jwc cordoba, argentina
+t:16986486
+k:estacion darkness|fragueiro y las vias, mariano fragueiro 1645, x5000 cordoba, argentina
+t:16080487
+k:dark coffee|mariano fragueiro 1645, x5001gba cordoba, argentina
+t:16431986
+k:el vergel|mariano fragueiro 1906, x5001gcf cordoba, argentina
+t:16480556
+k:la ofi cafeteria|justo jose de urquiza 1506, x5000kqp cordoba, argentina
+t:12571506
+k:say mood|balcarce 230, x5000 cordoba, argentina
+t:12474129
+m:happiness@saymood.com
+k:morrison tienda de ropa|ituzaingo 720, x5000ijp cordoba, argentina
+t:13412003
+m:morrison.cba@gmail.com
+k:sportex indumentaria masculina|centro, c. 15 631, b7620bdm balcarce, provincia de buenos aires, argentina
+t:66610497
+m:sportex.balcarce@gmail.com
+k:la mayorista|b7620 balcarce, provincia de buenos aires, argentina
+t:66488371
+m:lamayoristaweb@gmail.com
+k:espacio papel|av. recta martinolli 6667 loc 6, x5021 cordoba, argentina
+t:18103747
+k:libreria werjman|av. recta martinolli 8177 loc 3, x5147 cordoba, argentina
+t:12315520
+k:da vinci libreria|heriberto martinez, x5021 cordoba, argentina
+t:16710144
+k:libreria el panda|av. recta martinolli 8144, x5021 cordoba, argentina
+t:16659820
+k:pintureria en cordoba - pintarq|san antonio 3823 loc b, x5000 cordoba, argentina
+t:17363888
+m:administracion@pintarq.com.ar
+k:pintureria en cordoba - pintecord|avenida leandro, diag. ica esq, x5001 cordoba, argentina
+t:18115124
+k:colors market pintureria|diag. ica 1400, x5000 cordoba, argentina
+t:17039915
+k:pintureria pintecord|av. recta martinolli 7850, x5147 cordoba, argentina
+t:16740579
+k:farmacia del libertador|rio negro 5344, villa del libertador, x5017gfn cordoba, argentina
+t:18975908
+k:farmacia ninin valle cercano|jose benito cottolengo 979, x5000aaa cordoba, argentina
+t:16624092
+k:maxifarma comercial|ischilin 5996, x5017 cordoba, argentina
+t:16510682
+k:rotiseria la central de la comida|ocana 487, x5003 cordoba, argentina
+t:43139185
+k:" la roti "|mardoqueo molina 1277, x5000 cordoba, argentina
+t:17184074
+k:maestros pizzeros|francisco n de laprida 1048, x5000 cordoba, argentina
+t:12388470
+k:senna car detail - lavadero|9 de julio 3018, x5003crd cordoba, argentina
+t:17706944
+k:fabian lavado de autos|humberto 1o, x5000 cordoba, argentina
+t:18557567
+k:lavadero roly|sta fe 267, x5022abe cordoba, argentina
+t:18550789
+k:lavadero 2511|sta. ana 2497, x5010eee cordoba, argentina
+t:18585875
+k:lavadero el gringo|jose barros pazos 3343, x5000 cordoba, argentina
+t:16610671
+k:antilope point|nazaret 3453, x5000 cordoba, argentina
+t:16803881
+k:bandicoot detail|av. sagrada familia 750, x5003fgp cordoba, argentina
+t:16985280
+k:fanatic car wash|jose pacifico otero 1478, x5009 hsl, cordoba, argentina
+t:16625382
+k:kiosco "la normita"|raul orgaz 1234 x5013bza, orgaz, x5013bzb, cordoba, argentina
+t:16464936
+k:kiosco y sandwicheria los goro|padre luis monti 4479, x5013aks cordoba, argentina
+t:18562544
+k:lucia y beto multirubro|padre luis monti 4993 loc 1, x5012 cordoba, argentina
+t:18017856
+k:piedras en cordoba|padre luis monti 4402, x5013akt cordoba, argentina
+t:60603932
+k:primo resto bar|justo jose de urquiza 1971, x5001 cordoba, argentina
+t:16671428
+k:mama chen veggie|bv. los granaderos 2449, x5008etm cordoba, argentina
+t:17522915
+k:仲間 na•ka•ma – ʀᴀᴍᴇɴ ᴄᴏʀɴᴇʀ (nakama)|av. duarte quiros 399, x5000 cordoba, argentina
+t:16852613
+k:los cabritos.|raymundo montenegro 2764, x5000 cordoba, argentina
+t:15320540
+k:optica valle vision|justo jose de urquiza 297, x5000 cordoba, argentina
+t:18096411
+k:optica gandhi|av. mahatma gandhi 548, x5003 cordoba, argentina
+t:17053739
+k:milenio optica las flores|av velez sarsfield 3294, ciudadela, x5016 cordoba, argentina
+t:18114078
+k:punto de vista optica|damian garat 3255, x5008 cordoba, argentina
+m:pdvoptica@gmail.com
+k:u.o.m. seccional cordoba|lima 967, x5004fqi cordoba, argentina
+m:afiliaciones@uomcordoba.org.ar
+k:sindicato de maravillas (sdm)|libertad 326, x5000 cordoba, argentina
+t:13950029
+m:sindicatodemaravillas@gmail.com
+k:sutep|dr. t. achaval rodriguez 263, x5000bke x5000bke, cordoba, argentina
+m:prensa@sutep.org.ar
+k:camara de comercio de cordoba|av. gral. paz 79, x5022 cordoba, argentina
+t:13629827
+k:camara argentina de la construccion - delegacion cordoba|av. poeta leopoldo lugones 340, x5000 x5000hzq, cordoba, argentina
+t:13910946
