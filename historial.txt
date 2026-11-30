@@ -2454,3 +2454,117 @@ k:camara de comercio de cordoba|av. gral. paz 79, x5022 cordoba, argentina
 t:13629827
 k:camara argentina de la construccion - delegacion cordoba|av. poeta leopoldo lugones 340, x5000 x5000hzq, cordoba, argentina
 t:13910946
+k:verduleria graciela|cortazar 667, general bustos, x5001cwk cordoba, argentina
+t:16068370
+k:verduleria emanuel|juez barraco marmol 624, x5000cuj cordoba, argentina
+t:16828690
+k:federico verduleria|luis gonzaga cony 2430, x5001 cordoba, argentina
+t:16212779
+k:verduleria mis abuelos|anacreonte 282, x5000cxf cordoba, argentina
+t:13601000
+k:samoashop|ituzaingo 741, x5000ijo cordoba, argentina
+t:13416886
+m:ventas@samoashop.com.ar
+k:outdoor cordoba|entre rios 85, x5000 cordoba, argentina
+t:17491058
+m:outdoorcordoba@gmail.com
+k:baja california|av. hipolito yrigoyen 282, x5000jhp cordoba, argentina
+t:17014065
+m:bajacalifornia.clothes@gmail.com
+k:monimar express|ituzaingo 245, x5000ije cordoba, argentina
+t:56266695
+m:ventas@monimar.com.ar
+k:la fabrica zapatos doncheff|dr. manuel lucero 670, x5001ann cordoba, argentina
+t:12593296
+m:zapaterias@doncheff.com
+k:simonetta calzados|belgrano 896, x5000 cordoba, argentina
+t:15953175
+m:calzadossimonetta@gmail.com
+k:dino butelli — suc. rivadavia|98, rivadavia centro, cordoba, argentina
+t:16081635
+k:calzados alteza|presidencia, prudencio bustos 152, x5003dxd cordoba, argentina
+t:18126663
+k:matices libreria|rodriguez del busto 4086 local 92, x5008 cordoba, argentina
+t:17361717
+m:hola@matices.com.ar
+k:entre hojas libros|av. cdad. de valparaiso 3075, x5014 cordoba, argentina
+t:16778426
+m:entrehojaslibros1@gmail.com
+k:el espejo libros|paseo santa catalina, dean funes 163 local 4 y 5, x5000aac cordoba, argentina
+t:13288005
+m:espejoventas@elespejolibros.com.ar
+k:la libreria de bolsillo|entre rios 412, x5000 cordoba, argentina
+t:17030999
+m:v@q.jvj
+k:america muebles|av. colon 3852, x5000 cordoba, argentina
+t:13850199
+m:americamueblessrl@gmail.com
+k:dulces suenos|av. emilio caraffa 2529, x5000avn cordoba, argentina
+t:16817087
+k:valenziana muebles castro barros|av. castro barros 924, x5000htw cordoba, argentina
+t:17020537
+k:amoblamientos cordoba|bazan de pedraza 3138, x5009bzd cordoba, argentina
+t:16184218
+k:osiris clinica veterinaria|adolfo alsina 1737, x5012 cordoba, argentina
+t:18762685
+k:veterinaria centauro|av armada argentina 141, las flores, x5016dfb cordoba, argentina
+t:18784858
+k:especie-centro de especialidades veterinarias|san martin 1561, x5000ixi cordoba, argentina
+t:18177300
+k:cemvet - centro medico veterinario|esquina santiago baravino, javier lascano colodrero 2993, x5008 cordoba, argentina
+t:18638716
+k:canada honda – salud y deporte|enrique finocchietto 460, x5000 cordoba, argentina
+t:17650637
+k:gimnasio natural fit|jeronimo luis de cabrera 661, x5000gvm cordoba, argentina
+t:12537070
+k:gigagym centro|dean funes 478, x5000 cordoba, argentina
+t:16425721
+k:feel fitness gym club|mariano moreno 370, x5000 cordoba, argentina
+t:18179265
+k:gize – ᴅᴇʟɪᴄᴀᴛᴇssᴇɴ|e. bodereau 9307, x5018ffy cordoba, argentina
+t:18074542
+m:hello@gize.com.ar
+k:chocolatta - by andrea - libertad paseo rivera|agrim enrique bodereau 7571 stand n°0780, x5018 cordoba, argentina
+t:13931921
+k:panaderia, rosso|ricardo balbin, liniers &, villa allende, cordoba, argentina
+t:18038380
+k:reina carlota|veracruz 1057, x5220 villa allende, cordoba, argentina
+t:15188406
+k:paseo lugones|fray luis beltran esq av. manuel cardenosa, cordoba, argentina
+t:18355385
+k:lunaluz|av. monsenor pablo cabrera 4458, x5008 cordoba, argentina
+t:17728500
+k:xdescarte descartables|av. monsenor pablo cabrera 4339, x5008 cordoba, argentina
+t:16190650
+k:ksi todo|roberto cayol 3825, x5008 cordoba, argentina
+t:18773294
+k:supermercados mariano max|sta. ana 3551, x5000 cordoba, argentina
+t:12779128
+m:cdturnos@mmax.com.ar
+k:vea – cencosud [sucursal: 24 de septiembre]|av. 24 de septiembre 1330, x5000 cordoba, argentina
+t:16103490
+k:extra supermercados|x5000gud cordoba ar, jose maria bedoya 178, x5000 gud, cordoba, argentina
+t:17436485
+k:las rosas clinica estetica|luis de tejeda 4445 esquina, martel de los rios, x5009 ceg, cordoba, argentina
+t:18045651
+m:contacto@emeabe.com
+k:d'bellas beauty|panaholma 1254 casa 7, x5012 cordoba, argentina
+t:17539434
+k:estetica bel - centro integral de belleza|av. leandro n. alem 348, x5001 x5001hyo, cordoba, argentina
+t:16619641
+k:supermercado verde limon|av. carlos f. gauss 5105, x5021fgf cordoba, argentina
+t:16822243
+k:mercadito petrini|av. carlos f. gauss 5321, x5021 cordoba, argentina
+t:16609331
+k:don diego tienda gourmet|x5021fgz, av. carlos f. gauss 5899, x5021 cordoba, argentina
+t:18631078
+k:asociacion amigos de la capacitacion y el trabajo (aactra)|jujuy 388, x5000exe cordoba, argentina
+t:17647560
+m:aactracapacitaciones@gmail.com
+k:asociacion con vision de profesionales senior|rondeau 615, x5000 cordoba, argentina
+t:16224699
+k:atacc|juan antonio lavalleja 810, x5000 cordoba, argentina
+t:16132308
+m:consultas@atacc.com.ar
+k:colegio profesional de psicopedagogos de cordoba|dean funes 1475, x5000abc cordoba, argentina
+m:info@psicopedagogoscba.com.ar
