@@ -9,7 +9,7 @@ on:
     inputs:
       prueba:
         description: 'Modo prueba (true = no carga nada en Odoo)'
-        default: 'true'
+        default: 'false'
 
 permissions:
   contents: write
