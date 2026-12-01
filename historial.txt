@@ -2568,3 +2568,113 @@ t:16132308
 m:consultas@atacc.com.ar
 k:colegio profesional de psicopedagogos de cordoba|dean funes 1475, x5000abc cordoba, argentina
 m:info@psicopedagogoscba.com.ar
+k:calzados avenida|av. fuerza aerea argentina 4707, x5010 cordoba, argentina
+t:12631490
+m:calzadosavenidaweb@gmail.com
+k:montella|ituzaingo 572, x5000 cordoba, argentina
+t:17672909
+k:pili yo quiero|san lorenzo 195, x5000azk cordoba, argentina
+t:15171920
+k:klho | karamelho|jose manuel estrada 30, x5000 cordoba, argentina
+t:18553870
+k:atrapacuentos|belgrano 773, x5000 cordoba, argentina
+t:15123630
+k:hobby john|puerto de palos 676, x5012 cordoba, argentina
+t:16836246
+k:captura pintureria|
+t:16432589
+k:veterinaria zoo|quilino 4024, x5006 cordoba, argentina
+t:18685895
+k:veterinaria kopek|av. renault argentina 2096, x5017 cordoba, argentina
+t:16227271
+k:paris paris perfumeria|h, angelome 1948, s2132 funes, santa fe, argentina
+t:15621013
+m:perfumeria@parisparis.com.ar
+k:farmacia de la avenida|avenida argentina 295, x5200 dean funes, cordoba, argentina
+t:21452805
+k:carniceria corte criollo bv san juan|blvd. san juan 879, x5000 cordoba, argentina
+t:17872591
+k:la pequena granja|rio negro 805, cupani, x5010bmi cordoba, argentina
+t:16098585
+k:carnes y vinos del rey|dean funes 1194, x5000 cordoba, argentina
+t:17076342
+k:carniceria la cabana|jose maria bedoya 207, x5000 cordoba, argentina
+m:ventas@carniceriaslacabana.com.ar
+k:libreria mis 4 soles|calandria 575, x5003 cordoba, argentina
+t:16600661
+k:popeye mayorista - jugueteria y libreria - cordoba|buenos aires, centro 370, x5000 imh, cordoba, argentina
+t:12083568
+m:admin@popeye.ar
+k:libremak – libreria mayorista|neuquen 889 b° providencia, x5000 cordoba, argentina
+t:12881776
+m:juanledantes@hotmail.com
+k:tierra de juguetes|ing. olmos 272, x5186icz alta gracia, cordoba, argentina
+t:13142224
+m:tierradejuguetes@gmail.com
+k:toys taller|gbj, rosario de sta. fe 1092, x5004 cordoba, argentina
+t:16517438
+k:ferreteria pirulo|ovidio lagos 122, x5004acd cordoba, argentina
+t:17024066
+k:ferreteria ferrehogar|av. 24 de septiembre 2211, x5000 cordoba, argentina
+t:17048964
+k:ferreteria corralon imi|rosario de sta. fe 2733, x5004gdc cordoba, argentina
+t:16330207
+k:todo herrajes|catamarca 1412, x5004flt cordoba, argentina
+t:18933772
+k:harvey & willy's cordoba|av. jose maria eguia zanon 9107, x5000 cordoba, argentina
+t:64110891
+m:info@harveywillys.com
+k:tienda del terruno|las vertientes 9297, x5021 cordoba, argentina
+t:76199814
+m:schoenstatt.tienda@gmail.com
+k:otus market|villa, x5149 saldan, cordoba, argentina
+t:17872818
+k:optica americo|av. duarte quiros 231, x5000ale cordoba, argentina
+t:12453588
+k:openfarma san fernando|av. del libertador 3061, b1636 san fernando, provincia de buenos aires, argentina
+t:39107777
+m:info@openfarma.com.ar
+k:farmacia zinga san fernando|constitucion 652, b1646 san fernando, provincia de buenos aires, argentina
+t:22777700
+k:miller’s salon | peluqueria & barberia en costa warcalde|av. jose maria eguia zanon 9630, x5021 cordoba, argentina
+t:15516504
+k:sh hair salon|molino de torres 6413, x5021 cordoba, argentina
+t:13401341
+k:pinar – ᴇᴠᴇɴᴛᴏꜱ|av. jose maria eguia zanon 9630, x5021 cordoba, argentina
+t:13337490
+k:medes|av. jose maria eguia zanon 9630, x5021 cordoba, argentina
+t:16215659
+k:lofttstore|portobelo 2150, x5014 cordoba, argentina
+t:17043887
+m:lofttstore1@gmail.com
+k:ifk sports|francisco de paula castaneda 1157, x5000iae cordoba, argentina
+t:18697783
+m:tucorreo@mail.com
+k:showroom circulando.plus|av. duarte quiros 753, x5000 cordoba, argentina
+t:18697306
+m:circulandoplus@gmail.com
+k:montecarlo|mariano fragueiro 1738, x5000gcb cordoba, argentina
+t:16876553
+m:indumentariamontecarlo@gmail.com
+k:condor design - amoblamientos|ovidio lagos 44, x5004acb cordoba, argentina
+t:17371178
+m:info@condordesign.com.ar
+k:tusillon.com gral. paz|
+t:17893300
+m:contacto@tusillon.com
+k:sofa del rey - cordoba|lima 1324, x5000 cordoba, argentina
+t:13972285
+m:sofadelrey@gmail.com
+k:mas nivel home|ovidio lagos 311, x5004acg cordoba, argentina
+t:15337667
+m:masnivelhome@gmail.com
+k:lavadero de autos - power clean|trentino 1030, x5001 cordoba, argentina
+t:17674849
+k:detailing autocare rt|dr. gustavo brandan 925, x5016bzi cordoba, argentina
+t:16607868
+k:hi productos detailing|alcala 859, x5000 cordoba, argentina
+t:17961055
+k:unimed - obra social prepaga|c. 29, cordoba, argentina
+t:12939915
+k:cooperativa de servicios publicos de colonia caroya y jesus maria ltda|c. j alice sur 18, x5220 cordoba, argentina
+m:coop@coop5.com.ar
