@@ -2678,3 +2678,110 @@ k:unimed - obra social prepaga|c. 29, cordoba, argentina
 t:12939915
 k:cooperativa de servicios publicos de colonia caroya y jesus maria ltda|c. j alice sur 18, x5220 cordoba, argentina
 m:coop@coop5.com.ar
+k:elite wash|uritorco, x5011 cordoba, argentina
+t:18912650
+k:lava autos|av. recta martinolli 8428, x5021hzu cordoba, argentina
+t:16367661
+k:manucho lavadero|los jacintos 2362, x5108 la calera, cordoba, argentina
+t:12912491
+k:lavadero azul|av. las acacias 853, x5151 la calera, cordoba, argentina
+t:16007063
+k:el sendero gimnasio|av. rafael nunez 3683, x5009 cordoba, argentina
+t:16114134
+m:info@elsendero.com.ar
+k:chavero sports fisioterapia y entrenamiento deportivo|gregoria matorras 3736, x5000 x5009caj, cordoba, argentina
+t:12219463
+m:chaverosfk@gmail.com
+k:zoom fitness center - sede cerro|av. hugo wast 4543, 5009 cordoba, argentina
+t:16106004
+k:pf center|av. fernando fader 3945, x5003 cordoba, argentina
+t:16725874
+k:dietetica zona verde|av. j. m. de pueyrredon 246, x5000 cordoba, argentina
+t:16840381
+k:lavadero sucre|jose antonio de sucre 2083, x5001 gne, cordoba, argentina
+t:17407950
+k:lavadero|sucre, bartolome argensola &, cordoba, argentina
+t:16213035
+k:jfcardetail/ lavados a vapor de chasis y motor|jujuy 3048, x5001gqn cordoba, argentina
+t:18095026
+k:lavadero "el gaucho glorioso"|anacreonte 857, x5000 cordoba, argentina
+t:16760401
+k:opticas praga|blvr. chacabuco 889, x5000iii cordoba, argentina
+t:13845608
+m:marketing@opticaspraga.com.ar
+k:optica circasia|buenos aires 810, x5000 cordoba, argentina
+t:15312291
+k:optica zoom vision|san lorenzo 419 loc b, x5000azi cordoba, argentina
+t:16813620
+k:optica parmigiani|francisco n de laprida 20, x5000 cordoba, argentina
+t:15228080
+k:colibri escuela-taller de joyeria|dr. t. achaval rodriguez 2159 planta alta, x5000 cordoba, argentina
+t:15647011
+m:info@colibriescuelatallerdejoyeria.com
+k:taller joyeria m.cordoba|c. platino, 8, 1-0, 14014 cordoba, espana
+m:nombre@dominio.com
+k:encantados jugueteria|rio de janeiro 281, x5105 villa allende, cordoba, argentina
+t:13794500
+m:encantadosjugueteria@gmail.com
+k:la chinindrina (polirrubro)|san luis 140 loc 3, x5000 cordoba, argentina
+t:13206954
+k:red sarmiento farmacia y panalera beneficios vii|av. goycoechea 184, x5105 villa allende, cordoba, argentina
+t:17451215
+m:tiendaonline.redsarmiento@gmail.com
+k:farmacia vita nuova|av. eva peron 1230 local 3, x5150bxz saldan, cordoba, argentina
+t:17417006
+k:farmacia medicarlo 10|e. bodereau 9277, x5018 cordoba, argentina
+t:18928080
+k:farma express|e. bodereau 8374, x5021 cordoba, argentina
+t:18001101
+k:neozoo|e. bodereau 7571 loc 60, x5018dno cordoba, argentina
+t:16611983
+m:infoyour@gmail.com
+k:antonio nores veterinaria|e. bodereau 9377, x5018ffy cordoba, argentina
+t:16727345
+k:clinica veterinaria garcia lopez|e. bodereau 9090, x5018fft cordoba, argentina
+t:13929250
+k:veterinaria bodereau dra. eugenia|e. bodereau 9656 local 1 y 2, centro, x5105 villa allende, cordoba, argentina
+t:43519990
+k:lapeluqueriademartaalicia|agustin garzon 3563, x5006 cordoba, argentina
+t:13857960
+k:mlc peluqueria & depilacion|sgto. cabral 1276, x5006enk cordoba, argentina
+t:16976055
+k:peluqueria/barberia|5005, x5000 cordoba, argentina
+t:17544579
+k:lucas grosso peluqueria masculina|agustin garzon 3481, x5006 cordoba, argentina
+t:17078882
+k:el centro del peinador|sta rosa 133, x5019bva cordoba, argentina
+t:13138769
+m:centropeinador@gmail.com
+k:vino de pelo|x5000asd, entre rios 215 ofi 2, x5000asd cordoba, argentina
+t:18053337
+k:jorge luis uran peluqueria|9 de julio 399, x5000emj cordoba, argentina
+t:16818281
+k:urban – peluqueria & estetica|parana 383 loc 2, x5000hxg cordoba, argentina
+t:12470303
+k:farmacia el boticario|estacion de servicio ypf, alejandro vieyra 2375 locales 5 y 6, x5010fej cordoba, argentina
+t:17451419
+k:alta regalaria jugueteria|mariano fragueiro 1929, x5000gce cordoba, argentina
+t:13410996
+m:altaregaleria@gmail.com
+k:b&b polirrubro|mariano fragueiro 3820, x5001 cordoba, argentina
+t:18812718
+k:jarana cotillon descartables y reposteria|mariano fragueiro 2308, x5001gcn cordoba, argentina
+t:18177829
+k:estetica general paz|av. 24 de septiembre 1713, x5004ftu cordoba, argentina
+t:18639999
+k:auge estetica & spa|juan larrea 1671, x5004 cordoba, argentina
+t:16225288
+k:keianef beauty center|gral. martin de guemes 199, x5000 cordoba, argentina
+t:18529334
+k:perfectia estetica & bienestar|fray mamerto esquiu 375, x5000 cordoba, argentina
+t:17064190
+k:camara oficial de comercio, industria y servicios de cordoba|c. perez de castro, 1, centro, 14003 cordoba, espana
+m:dpd@camaracordoba.com
+k:camara de comercio italiana de cordoba|27 de abril 255 1er piso, x5000aee cordoba, argentina
+m:adm@camitcor.org.ar
+k:asimra|justo jose de urquiza 2025, x5000ftg cordoba, argentina
+t:52638822
+k:u.o.c.r.a union obrera de la construccion de la republica de argentina|av. gral. paz 624, x5000jlt cordoba, argentina
+m:consultasyreclamosgremiales@uocra.org
