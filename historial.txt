@@ -2785,3 +2785,110 @@ k:asimra|justo jose de urquiza 2025, x5000ftg cordoba, argentina
 t:52638822
 k:u.o.c.r.a union obrera de la construccion de la republica de argentina|av. gral. paz 624, x5000jlt cordoba, argentina
 m:consultasyreclamosgremiales@uocra.org
+k:indukar sa|san martin 501, x5000 cordoba, argentina
+t:13577338
+k:carnes mariano fontana|oncativo, san martin y, x5000fdb cordoba, argentina
+t:16197374
+k:carnes mario|av. colon 350 puesto 3, x5000 cordoba, argentina
+t:15409660
+k:puesto julian cabritos y lechones|oncativo 10, x5014 cordoba, argentina
+t:16686621
+k:optica vision infinita suc talleres|mauricio yadarola 1699 loc 30, x5000 cordoba, argentina
+t:18593665
+k:ferreteria tronca|rivadavia 476, x5021kej cordoba, argentina
+t:17033852
+m:ventas@ferreteriatronca.com
+k:faber – ferreteria|san jeronimo 319, x5000agg cordoba, argentina
+t:17447138
+k:ferreteria los amigos|obispo salguero 525 loc a, x5000 cordoba, argentina
+t:12347911
+k:ferreteria agucons|buenos aires 1179, x5000imw cordoba, argentina
+t:18014703
+k:the shakery - fuel & coffee bar|av. ambrosio olmos 1140, x5000 cordoba, argentina
+t:17892491
+k:spa mahila unisex|x5000emi, 9 de julio 487, x5000emi cordoba, argentina
+t:12225431
+m:reservas@mahilaspaunisex.com
+k:natalia maurice estetica integral|9 de julio 229 1°piso oficina 9, x5000 cordoba, argentina
+t:18727199
+m:info@yourcompany.com
+k:tonelli pintureria vgb (fadepa)|las magnolias 204, x5149 villa gral. belgrano, cordoba, argentina
+t:46439998
+k:pintureria almacolor|luis jose de tejeda 4455, x5009ceg cordoba, argentina
+t:71594449
+k:colore pinturerias|av. recta martinolli 5720, x5021hxt cordoba, argentina
+t:16182777
+k:cubo pintureria|heriberto martinez 6310, x5021 cordoba, argentina
+t:17469690
+k:libreria sol|blvd. de los alemanes 4310, x5022 epp, cordoba, argentina
+t:12606579
+k:casa de compras mayorista|av. padre antonio maria claret 5971, x5147 cordoba, argentina
+t:14591543
+k:la brujita|blvd. de los alemanes 4790, x5147 cordoba, argentina
+t:18135532
+k:saber libreria y papeleria|javier lascano colodrero 2904, x5008alj cordoba, argentina
+t:13110130
+k:practikosas|lima 10, x5000 cordoba, argentina
+t:13203169
+k:repuestos guinazu|av. juan b justo 9857, x5145 cordoba, argentina
+t:16217242
+k:mecanica general jaime|mauricio yadarola 580, x5001 cordoba, argentina
+t:13486187
+k:mecanica integral pagliarani|palestina 253, x5000ghe cordoba, argentina
+t:13712268
+k:taller nano - gg performance|av. colon n° 3250, x5000 cordoba, argentina
+t:17619524
+k:casa moreno ferreteria|av. cdad. de valparaiso 3610, x5016fhn cordoba, argentina
+t:16765099
+k:la tienda de juan sas|mal paso 3133, x5000 cordoba, argentina
+t:15505423
+k:constantino joyas|tucuman 255, x5000 cordoba, argentina
+t:13597450
+k:royal joyas|ingreso de la galeria galeria via nueva, tucuman 41, x5000 cordoba, argentina
+m:usuario@mail.com
+k:cb gym|obispo salguero 387, x5000iag cordoba, argentina
+t:55207304
+k:hero gym general paz|domingo f. sarmiento 886, x5000 cordoba, argentina
+t:16534195
+k:qivox smart gym - general paz|av. gral. paz 476, x5002igr cordoba, argentina
+m:manantiales@qivox.com.ar
+k:lo de jacinto|av. pablo ricchieri 2689 local 2, x5000 cordoba, argentina
+t:17602017
+m:atencionalclienteldj@gmail.com
+k:tonda pizzeria napoletana|wenceslao paunero 2057, x5000 cordoba, argentina
+t:17710088
+k:polleria|av. rogelio nores martinez 2790, x5014 cordoba, argentina
+t:16338462
+k:abeja negra|av. concepcion arenal 369, x5000 cordoba, argentina
+t:18611111
+k:lavadero liceo y estetica vehicular|alonso de ercilla 4835, x5019 cordoba, argentina
+t:18740557
+k:centro dermatologia, estetica y nutricion - dra. cerrolaza|blvd. san juan 1373, x5000jhq cordoba, argentina
+t:12927765
+m:consultoriocerrolaza@gmail.com
+k:viuti estetica|misiones 1271, x5000 cordoba, argentina
+t:18695856
+k:eden estetica love|julio a. roca 832, x5000 cordoba, argentina
+t:18568462
+k:espacio elysium armonia y bienestar by graciela suarez|equilibrium gym, av. j. m. de pueyrredon 1214, x5000mxh cordoba, argentina
+t:12438375
+k:lo+rico panaderias|av. agrim enrique bodereau 9810 local 1, x5150hcd cordoba, argentina
+t:16061827
+k:panaderia la princesita|rio de janeiro 1663, x5105 villa allende, cordoba, argentina
+t:18606066
+k:farmacias grassi|blvr. chacabuco 687 loc 3, x5000 cordoba, argentina
+t:85626359
+m:tiendaonline@grupograssi.com
+k:redvig farma farmacia del prado|dean funes 1156, x5000aax cordoba, argentina
+t:48602020
+k:cooperativa salud y bienestar ltda.|av. gral. paz 133 10f, x5000 cordoba, argentina
+t:12389993
+k:cooperativa de trabajo mi ciudad|sarmiento 750 piso 4 dpto a, 5000 cordoba, argentina
+t:13088376
+k:fopc federacion odontologica de la provincia de cordoba|9 de julio 1109, x5000 x5000emw, cordoba, argentina
+t:12159990
+m:info@fopc.org.ar
+k:camara de comerciantes e industriales mayoristas de la pcia. de cordoba|buenos aires 330, x5000imh cordoba, argentina
+m:contacto@camaramayoristacba.com
+k:ciiecca camara de industrias informaticas, electronicas y de comunicaciones del centro de argentina|abad e illana 85, x5001cha cordoba, argentina
+m:info@ciiecca.org.ar
