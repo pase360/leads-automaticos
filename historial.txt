@@ -2892,3 +2892,110 @@ k:camara de comerciantes e industriales mayoristas de la pcia. de cordoba|buenos
 m:contacto@camaramayoristacba.com
 k:ciiecca camara de industrias informaticas, electronicas y de comunicaciones del centro de argentina|abad e illana 85, x5001cha cordoba, argentina
 m:info@ciiecca.org.ar
+k:carrefour hipermercado|av. colon 4880, x5003 cordoba, argentina
+t:20401228
+k:estacion - mercado de sabores|obispo salguero 635, x5000 cordoba, argentina
+t:17316236
+k:kulia - cafe de especialidad|estrada 884, b1625 belen de escobar, provincia de buenos aires, argentina
+t:28843703
+k:delicious coffee|hipolito yrigoyen 519, b1625fwi belen de escobar, provincia de buenos aires, argentina
+t:76108216
+k:bluma|mitre 478, b1625 belen de escobar, provincia de buenos aires, argentina
+t:84305579
+k:lunaria librerias - paseo del jockey|shopping paseo del jockey, bv elias yofre 1050, 5016 cordoba, argentina
+t:17316312
+m:lunaria.rrhh@gmail.com
+k:mundo lectura libreria y tienda online|av. velez sarsfield 49, x5000 jja, cordoba, argentina
+t:16506200
+m:mundolectura2@gmail.com
+k:doble c buro grafico|av. pablo ricchieri 2872 loc 1, x5016oxp cordoba, argentina
+t:18512020
+m:doblec.grafica@gmail.com
+k:ruben libros|dean funes 163, pje. sta catalina centro locales 1 y 2, x5000aac cordoba, argentina
+t:17550085
+m:contacto@rubenlibros.com.ar
+k:grido helado|sta. ana 2426, x5002dav cordoba, argentina
+t:18725764
+k:wollen – ꜱᴡɪꜱꜱ ɪᴄᴇ ᴄʀᴇᴀᴍ [capitalinas]|humberto 1o 630, x5000 cordoba, argentina
+t:12548420
+k:grido helado|av. colon 1920, x5003 cordoba, argentina
+t:12368053
+k:aspen helado artesanal y cafe (canada)|av. figueroa alcorta 123, x5000aaa cordoba, argentina
+t:41239608
+k:kiosco despensa san mateo|san mateo 1618, x5000ayb cordoba, argentina
+t:17370011
+k:marcela|juan capistrano tissera 1498, x5000ajb cordoba, argentina
+t:17538258
+k:taller mecanico martin|arrecifes 586, x5003 cordoba, argentina
+t:16503018
+k:taller mecanico risso sm|gral. manuel de escalada 3245, x5012 cordoba, argentina
+t:18977667
+k:taller mecanico mar-car don bosco|av. mahatma gandhi 399, x5003dwg cordoba, argentina
+t:16003175
+k:mecanica martinez|los alelies 2078 b, x5125 la floresta, cordoba, argentina
+t:12329228
+k:carnes jr|mariano larra 3613 5009, x5009 cordoba, argentina
+t:16376000
+k:carnicerias la macarena|x5000 rio bamba, cordoba, argentina
+t:17263791
+k:cortes de campo premium|cabo luis caceres 6783, esq. av. mahatma gandhi, 5003 nuevo urca, cordoba, argentina
+t:18155501
+k:carnes king|av. sagrada familia 1178, x5000 cordoba, argentina
+t:18633004
+k:paulina pilates|juan de molina navarrete 1397, x5009 cordoba, argentina
+t:16373592
+m:paulinatomasini74@gmail.com
+k:cedes centro de entrenamiento|av. rafael nunez 3930, x5009 cordoba, argentina
+t:16433529
+k:benefit electrofitness cerro de las rosas|av. fernando fader 3903 local 4/5, x5009 cordoba, argentina
+t:15525083
+k:up fitness club|la cordillera 4628, x5000 cordoba, argentina
+t:12373033
+k:antonella joyas|independencia 508, x5000iul cordoba, argentina
+t:13974693
+m:antonellaajoyass@gmail.com
+k:candelia joyas - plata 925|independencia 222, x5000 cordoba, argentina
+t:18754402
+k:sedo gym|av. armada argentina 2240, x5017 cordoba, argentina
+t:16665794
+k:habitus gym|maestro vidal 1467, x5010 cordoba, argentina
+t:18501676
+k:indoor plaza – wellness club|roma 124, x5021dcd cordoba, argentina
+t:16884142
+k:fuzion fit|montevideo 608, x5016 cordoba, argentina
+t:18782969
+k:sawa – ᴀʟᴍᴀᴄᴇɴ ɴᴀᴛᴜʀᴀʟ|menendez pidal 3996, x5009 cordoba, argentina
+t:15172729
+k:cerroplast s.a.– urca|avenida ramon menendez pidal 3930, x5009 cordoba, argentina
+m:ecommerce@cerroplast.com
+k:via verde poeta lugones|fray luis beltran s/n, x5008 aji, cordoba, argentina
+t:14771982
+m:administracion@viaverde.com.ar
+k:koko's sandwich|manuel quintana 2686, x5000 cordoba, argentina
+t:18524641
+k:bill's lomos ii - alto verde|emilio pettoruti 2610, x5000 cordoba, argentina
+t:18652595
+k:el tori|bv. los granaderos 3399, x5008 cordoba, argentina
+t:18144477
+k:verduleria brother|x5017 cordoba, argentina
+t:16771062
+k:glee pet market [hipermercado carrefour recta martinolli]|av. recta martinolli 7850, x5021 cordoba, argentina
+t:13175777
+m:info@glee.pet
+k:veterinaria la huella nva. cba.|av. ambrosio olmos 779, x5000 cordoba, argentina
+t:16762173
+k:centro medico veterinario bichos vet|av. rogelio nores martinez 2951, x5016jeg cordoba, argentina
+t:17270350
+k:petone veterinaria|luis jose de tejeda 3949, x5009 cordoba, argentina
+t:18186322
+k:verdemanzzana libreria y jugueteria|tucuman 2445, x5001 grm, cordoba, argentina
+t:13274072
+m:verdemanzzanaventas@hotmail.com
+k:asociacion civil mirada diversa|neuquen 231, x5000 cordoba, argentina
+t:18061405
+k:camara empresarial de jesus maria y sinsacate asociacion civil|espana, c. m yadarola 797, jesus maria, cordoba, argentina
+m:ccjm@coop5.com.ar
+k:cordoba athletic club|jardin espinosa, arganaras y murguia 3251, x5014hoa cordoba, argentina
+t:18015840
+k:jockey club cordoba|av. cdad. de valparaiso 3589, x5016 cordoba, argentina
+t:18568001
