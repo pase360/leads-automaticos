@@ -2999,3 +2999,106 @@ k:cordoba athletic club|jardin espinosa, arganaras y murguia 3251, x5014hoa cord
 t:18015840
 k:jockey club cordoba|av. cdad. de valparaiso 3589, x5016 cordoba, argentina
 t:18568001
+k:via libre calzados|san jeronimo 3079, x5000 cordoba, argentina
+t:12002914
+m:info@vialibrecalzados.com.ar
+k:nico | villa el libertador|av. de mayo 1362, x5017 cordoba, argentina
+t:16278787
+k:zapateria loribell|obispo lascano 2959, x5000 cordoba, argentina
+m:loribellrestauraciones@gmail.com
+k:mayorista encanto importaciones|buenos aires 371, x5000 cordoba, argentina
+t:12022985
+m:info@encantoimportaciones.com
+k:m y m mi mundo|4377, x5006 cordoba, argentina
+t:17190826
+k:la feria del nino|san martin 396, san martin 39, x5000 cordoba, argentina
+t:12064599
+k:tiendas leon|sta rosa 284, x5000esf cordoba, argentina
+t:18588221
+k:boutique nancy|galeria libertad, 9 de julio 151 loc 7, x5000 cordoba, argentina
+t:18501229
+k:penalazo|galeria mitre, loc 10, x5000 cordoba, argentina
+t:18790808
+k:alter ego indumentaria®|9 de julio 241 245, x5000epc cordoba, argentina
+m:ivanamanzanelli@gmail.com
+k:aruma|bv. los granaderos 1709, x5008etf cordoba, argentina
+t:13207402
+m:arumacba@hotmail.com
+k:manchitas|9 de julio 340, x5000 cordoba, argentina
+t:13877537
+m:manchitassrl@gmail.com
+k:hula hula tienda|uruguay 529, x5000bek bek, cordoba, argentina
+t:17501086
+m:hulahulamail@gmail.com
+k:amara|luis jose de tejeda 4217, x5000 cordoba, argentina
+t:17515965
+k:doctora pepa veterinaria de exoticos|av. ambrosio olmos 782, x5000jgp cordoba, argentina
+t:13070164
+k:veterinaria san carlos|av. madrid 2395, x5000 cordoba, argentina
+t:16782042
+k:tienda para mascotas san jose|av. revolucion de mayo 1586, x5014 cordoba, argentina
+t:16331087
+k:repre.vet|diego diaz 778, x5008 cordoba, argentina
+t:16831405
+k:peregrino coffee roasters|santiago temple 134, x5000cvc cordoba, argentina
+t:13223757
+m:coffeeroastersperegrino@gmail.com
+k:rose lane cafe|obispo trejo 992, x5000iyt cordoba, argentina
+t:13082886
+k:carniceria el bergantin|almte. guillermo brown 1593, x5010aws cordoba, argentina
+t:16429605
+k:carniceria la entranita|av fuerza aerea, av. fuerza aerea argentina 3052, x5010 cordoba, argentina
+t:17019442
+k:carniceria barbosa (polirubro)|lagunilla 2589, x5011 cordoba, argentina
+t:16983321
+k:carnes shop|manuel gomez carrillo 2760, x5010 cordoba, argentina
+t:12694924
+k:lusqtoff store cordoba|av. emilio caraffa 2795, x5008aqc x5008aqc, cordoba, argentina
+t:18917818
+m:lqstore.cordoba@gmail.com
+k:ferreteria "punto clave"|dean funes 2199, x5003 cordoba, argentina
+t:18152913
+k:ferreteria los granaderos|bv. los granaderos 2583, x5008 cordoba, argentina
+t:16138148
+k:ferreteria punto clave ii|dean funes 2861, x5003cvy cordoba, argentina
+t:17418215
+k:farmacia helse farma saldan|estacion de servicio shell, av. eva peron 1554 loc 1, x5150byf saldan, cordoba, argentina
+t:13526394
+m:info@helsefarma.com
+k:farmacia kulinski ii|tte. gral. donato alvarez 9556, x5022iho cordoba, argentina
+t:43341843
+k:farmacity|rio de janeiro 1390, villa allende, cordoba, argentina
+t:18627550
+k:msfarma|cruz alta 8351, x5147 cordoba, argentina
+t:18699798
+k:simplemente carnes suc altamira|agustin garzon 3911, x5006 cordoba, argentina
+t:12211619
+k:carniceria fruteria "oscar"|x5006gpy, lopez y planes 4399-4481, x5006gpw cordoba, argentina
+t:16606498
+k:los sabio rotiseria vegetar|av. maipu 472, x5000ibj cordoba, argentina
+t:17434333
+k:cerrajeria maipu|gral. alvear 185, x5000ilc cordoba, argentina
+t:16183828
+k:rotiseria j&p|hualfin 186, x5003 cordoba, argentina
+t:17593602
+k:una masa|balcarce 355, x5000 cordoba, argentina
+t:17517007
+k:optica nalbandian & co.|av. velez sarsfield 4051 loc 35, x5016 cordoba, argentina
+t:17433377
+k:optica ver-c|jju, av. velez sarsfield 792, x5000 cordoba, argentina
+t:17697489
+k:taller mecanico mym|juan larrea 1864, x5004 cordoba, argentina
+t:17043556
+k:fdm car service|san jeronimo 1996, x5000 cordoba, argentina
+t:17558111
+k:taller mecanico renault y multimarcas|x5000 cordoba, argentina
+t:16595259
+k:taller mecanico educars|taboada y lemos 3211, x5000dzo cordoba, argentina
+t:15280290
+k:american vending - los boulevares|nuevo jardines del boulevard, adolfo doering 6100, x5021 cordoba, argentina
+t:13600658
+m:av@americanvending.club
+k:a.m.d. asociacion mutualista del docente de la provincia de cordoba|independencia 340, x5000iug x5000iug, x5000iuh cordoba, argentina
+m:atencionalsocio@amdcba.org.ar
+k:ademe cordoba|kai, jujuy 487, x5000 cordoba, argentina
+m:gremioademe@yahoo.com.ar
