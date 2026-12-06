@@ -3102,3 +3102,107 @@ k:a.m.d. asociacion mutualista del docente de la provincia de cordoba|independen
 m:atencionalsocio@amdcba.org.ar
 k:ademe cordoba|kai, jujuy 487, x5000 cordoba, argentina
 m:gremioademe@yahoo.com.ar
+k:pintegral pinturerias|av. velez sarsfield 5360, x5017 cordoba, argentina
+t:12393383
+m:pintureriaspintegral@gmail.com
+k:pintureria en cordoba - pintecord|hipermercado libertad, aux, av. amadeo sabattini 3250, 5000, x5014 cordoba, argentina
+t:12125132
+k:domus pintureria|mariano fragueiro 2492, x5001 cordoba, argentina
+t:18017843
+k:distribuidora jeri|cura gabriel brochero 831, x5001hor cordoba, argentina
+t:17480921
+k:polirubro r & b|francisco de toledo 1505, x5000 cordoba, argentina
+t:18135349
+k:encendido super|av. juan b. justo 3702, general bustos, x5001gyp cordoba, argentina
+t:17414592
+k:zona uno|republica de siria 944, x5001hmr cordoba, argentina
+t:18140760
+k:mundo ferretero|av. velez sarsfield 1296, x5000 cordoba, argentina
+t:17032802
+k:ferreteria 711 cordoba. solo whatsapp|av. velez sarsfield 858, x5000jjv x5000jjv, cordoba, argentina
+t:16719908
+k:ferreteria el nuevo hornero|julio a. roca 424, x5000cqo cordoba, argentina
+t:17272572
+k:ferreteria martin|ayacucho 421, x5000jui cordoba, argentina
+t:15468934
+k:joyeria paez|bv elias yofre 1050, x5014hjy cordoba, argentina
+t:12332100
+m:fundicion.paez@gmail.com
+k:thelma joyas|c5014 cordoba, argentina
+t:16176502
+k:emma joyas|san martin 39, x5000 cordoba, argentina
+t:16355414
+k:arte joyas|centro, tucuman 11, x5000jsa cordoba, argentina
+t:12521888
+k:lavautos artsaj|libertad 1544, x5000 cordoba, argentina
+t:13752233
+k:la gigante de alberdi|la rioja 1994, x5003 cordoba, argentina
+t:12369255
+m:lagiganteferreteria@gmail.com
+k:ferreteria dm|sta. ana 1879, x5000 cordoba, argentina
+t:18061432
+k:buloneria santa ana|sta. ana 2910, x5003 cordoba, argentina
+t:16077806
+k:ferreteria maxi cord|av duarte quiros 1795, barrio alberdi, x5002aob cordoba, argentina
+t:18930986
+k:gimnasio cerberus|abel chaneton 53, x5000 cordoba, argentina
+t:18040582
+k:evo club|x5011bwb, dr. luis podesta costa 3210, x5011bwb cordoba, argentina
+t:17629283
+k:complejo argentino gym|rio primero 1229, x5000 cordoba, argentina
+t:16190855
+k:la sante. sanfar|avenida hipolito yrigoyen 3636, san fernando, b1646, provincia de buenos aires, argentina
+t:55757378
+m:atencionalclienteargentina@farmatodo.com
+k:farmacia pelman|av. pres. peron 3302, b1644cyx buenos aires, provincia de buenos aires, argentina
+t:65523475
+m:web@farmaciaspelman.ar
+k:alternativa muebles|ucacha 1927, x5006 hwc, cordoba, argentina
+t:16630600
+m:alternativa@alternativamuebles.com.ar
+k:el artesano muebles de pino|av. juan b justo 2349, x5000 cordoba, argentina
+t:13644993
+m:ventas@mueblesdepino.com.ar
+k:fabrica de sillones|athos pampa, x5006 cordoba, argentina
+t:16133156
+k:erica pasos estetica|nicolas avellaneda 87, x5000 cordoba, argentina
+t:13410501
+k:satien spa & estetica|san jose de calasanz 58, x5000lhb cordoba, argentina
+t:13427932
+k:alo espacio beauty|sta rosa 1484, x5003 cordoba, argentina
+t:17603501
+k:deporbas villa belgrano|jose henry 5265, x5000 cordoba, argentina
+t:18529769
+m:deporbas@deporbas.com.ar
+k:evo club|jose henry 5275, x5021 cordoba, argentina
+t:17686021
+k:club norte fitness+gym|av. carlos f. gauss 5400, x5021fgv x5021fgv, cordoba, argentina
+t:18504601
+k:be social fitness|av. carlos f. gauss 5656 piso 2, x5021fgx cordoba, argentina
+t:12227000
+k:veterinaria alem ituzaingo|ituzaingo 665, x5000azg cordoba, argentina
+t:15061111
+m:tiendaonline.ar@veterinariaalem.com
+k:summa veterinaria|jose roque funes 1660, x5009 lfr, cordoba, argentina
+t:17147374
+k:veterinaria cordoba|jujuy, x1495kbg cordoba, argentina
+t:17644824
+k:timagu clinica veterinaria|misiones 1395 b° maurizzi, cqu, x5000 cordoba, argentina
+m:contacto@mivetshop.com.ar
+k:astor restaurante|av. velez sarsfield 365, x5000jjd cordoba, argentina
+t:17736392
+k:fabrica de pastas frescas la abuelina|av. velez sarsfield 3284, x5016gdq cordoba, argentina
+t:18355073
+k:lomitos el bosque|av del dante 841, x5000 cordoba, argentina
+t:16503864
+k:escaleno resto bar|deodoro roca 605, x5000 cordoba, argentina
+t:18792211
+k:corpus bel|san martin 28 2do piso, x5000 cordoba, argentina
+t:13484016
+m:corpusbel@gmail.com
+k:may studio|san martin 119, x5003 cordoba, argentina
+t:17318332
+k:club biblioteca popular recreativo deportivo alberdi|12 de octubre 1995, x5003 cordoba, argentina
+t:16111946
+k:club social y deportivo las rosas|ricardo pedroni 1856, x5003 cordoba, argentina
+m:lasrosasclubsocial@gmail.com
