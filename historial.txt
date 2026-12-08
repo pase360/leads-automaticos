@@ -3307,3 +3307,100 @@ t:17305802
 m:dosveintidoscba@gmail.com
 k:ministerio de cooperativas y mutuales|27 de abril 172, x5000aed x5000aed, cordoba, argentina
 t:17578100
+k:impertodo|av. duarte quiros 2698, x5000 cordoba, argentina
+t:16320030
+k:pintureria en cordoba - pintecord|av. colon 4305, x5003 cordoba, argentina
+t:12491979
+k:farma vida xv|av. cdad. de valparaiso 3042, x5000 cordoba, argentina
+t:18126741
+m:tiendaonline@farmavidavm.com
+k:todofarma|av. rogelio nores martinez 3061, x5016 cordoba, argentina
+t:18659198
+k:farmacia del carmen 1|celso barrios 2411, x5014 cordoba, argentina
+t:17477838
+k:the pink chair|av. recta martinolli 7020, x5021 cordoba, argentina
+t:12362382
+m:contacto@thepinkchair.com.ar
+k:atlas home deco|av. recta martinolli 7760, x5000 cordoba, argentina
+t:18085138
+k:deco shop arguello|tte. gral. donato alvarez 8446, x5022 cordoba, argentina
+t:13880116
+k:ucle muebleria y colchoneria|blvd. de los alemanes 5834, x5147 cordoba, argentina
+t:17562597
+k:optica amuchastegui contactologia audiologia|belgrano 24, x5000jqb cordoba, argentina
+m:info@amuchasteguiweb.com.ar
+k:farmacia monserrat|baradero 2853, x5014 cordoba, argentina
+t:16122222
+k:rustico pastas frescas|balcarce 463, x5000 cordoba, argentina
+t:15913270
+m:rustico.pastas@gmail.com
+k:artistica el rincon|centro, obispo salguero 237 loc 3, x5000iae cordoba, argentina
+t:13800082
+m:elrinconartistica@gmail.com
+k:todohockey cordoba|torre duomo, transito caceres de allende 415, x5000hve cordoba, argentina
+t:12739512
+m:ventas@todohockey.com.ar
+k:caracol jugueteria|centro, av. juan kelly 741, b7620efb balcarce, provincia de buenos aires, argentina
+m:infocaracoldigital@gmail.com
+k:tropillas food|comechingones 1555, x5000 cordoba, argentina
+t:18658768
+k:lo+rico empanadas|av. fuerza aerea argentina 3014 loc.3, x5010jkp cordoba, argentina
+t:16215458
+k:trespisos sandwich|franz schubert 1436, x5000 cordoba, argentina
+t:12769204
+k:tiwanaku – ʀᴇsᴛᴏ ʙᴀʀ|crisologo oliva 2046, x5000 cordoba, argentina
+t:18950953
+k:frigorifico argentino|av. las malvinas 3107, x5012 cordoba, argentina
+t:12421363
+k:carniceria de alejandro|yofre sur, padre luis monti 4400, x5013 akq, cordoba, argentina
+t:16804126
+k:frigorifico la estancia|av. las malvinas 3401, x5012 cordoba, argentina
+t:16674361
+k:carniceria don yofre|jacinto de altolaguirre 1734, x5013cgg cordoba, argentina
+t:15401066
+k:libreria del palacio|nueva cordoba, ituzaingo 882 planta baja, x5000 cordoba, argentina
+t:97326462
+k:libreria buenos aires|buenos aires 536, x5000iml cordoba, argentina
+t:16666337
+k:libreria yeny - san lorenzo 323 - nva cba|san lorenzo 323, x5000azf cordoba, argentina
+t:13501019
+k:la libreria|juan a. lavalleja 29, x5000 cordoba, argentina
+t:16138199
+k:republica de la carne|av. duarte quiros 5130, x5002 cordoba, argentina
+t:18156595
+k:distribuidora norte|emilio lamarca 3949, x5000dvk cordoba, argentina
+t:12521612
+k:farmacia maillot|av. monsenor pablo cabrera 1837, x5008hha cordoba, argentina
+t:17373637
+m:contacto@farmaciamaillot.com.ar
+k:farmacia andrea cascon ii|providencia, sta fe 704, x5000lvp cordoba, argentina
+t:17015817
+k:farmaservis|zumaran, bv. los granaderos 2108, x5008 cordoba, argentina
+t:16644426
+k:farmacia fornero|cdad. de tampa 2490, x5008khl cordoba, argentina
+t:18828278
+k:olearo & guillen|residencial santa ana, hipolito vieytes 1167, x5010 aok, cordoba, argentina
+t:12128487
+m:olearoguillen@hotmail.com
+k:sport service|juan h. vieytes 1245, x5000 cordoba, argentina
+t:13020057
+k:taller mecanico-gomeria fanic|maestro vidal 1370, x5010bhp cordoba, argentina
+t:13058202
+k:el aleman|almirante brown 1788, av. fuerza aerea argentina 2750, x5010 cordoba, argentina
+t:15295328
+k:dietetica santeria naturalya|av. 24 de septiembre 1409, x5004 fto, cordoba, argentina
+t:17291344
+k:api diet|libertad 1974, patria, x5004fer cordoba, argentina
+t:16265060
+k:natural green|catamarca y general deheza, x5000 cordoba, argentina
+t:15929916
+k:vida verde- verduleria y dietetica|vida verde, av. gral. ortiz de ocampo 386, x5004 cordoba, argentina
+t:18033207
+k:uluru - monolito de cafe|figueroa alcorta 288, x5105 villa allende, cordoba, argentina
+t:17881132
+k:panicafetm [villa allende]|azcuenaga 248, x5105 villa allende, cordoba, argentina
+t:15489701
+k:verduleria damian|bernardo o'higgins 3152, x5000 cordoba, argentina
+t:17360387
+k:verduleria y polleria richieri | ohiggins|bernardo o'higgins 3324, x5014 cordoba, argentina
+t:16963637
