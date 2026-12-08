@@ -3206,3 +3206,104 @@ k:club biblioteca popular recreativo deportivo alberdi|12 de octubre 1995, x5003
 t:16111946
 k:club social y deportivo las rosas|ricardo pedroni 1856, x5003 cordoba, argentina
 m:lasrosasclubsocial@gmail.com
+k:taller integral bustos|igualdad 2824, x5003 cordoba, argentina
+t:16197809
+m:info@tallerbustos.com
+k:servicio mecanico raul rossi|av. colon 2543, alberdi, x5003dcj cordoba, argentina
+t:17248003
+k:cipriano victor supermercado mayorista|fournier 2364, x5011 cordoba, argentina
+t:18825562
+m:info@ciprianomayorista.com.ar
+k:punto sur|ricardo lopez cabrera 2620, x5020 cordoba, argentina
+t:17324458
+k:tienda fresh colon|av. colon 3080, x5000ddo cordoba, argentina
+t:18601823
+k:heladeria via bana barrio cerveceros|ricardo musso 4155, x5014 cordoba, argentina
+t:18500510
+k:almacen de exquisiteces [paseo libertad lugones]|damian garat 3255, x5008ahe x5008ahe, cordoba, argentina
+t:13911081
+m:almacendeexquisiteces.mkt@gmail.com
+k:oats market & brunch|azor grimaut 3130, x5000 cordoba, argentina
+t:17670657
+k:antojos de poeta|santiago baravino 4750, x5008 cordoba, argentina
+t:16204916
+k:neverland paseo libertad lugones|manuel cardenosa y fray luis beltran, x5008 cordoba, argentina
+t:16184806
+k:gps taller - mec. e inyec. electronica vasco pagola|pje. samay huasi 2040, x5000 cordoba, argentina
+t:12881058
+k:n m mecanica integral|n. rodriguez pena 1336, x5000 cordoba, argentina
+t:15991630
+k:mecanica a domicilio cba|soldado ruiz 972, x5000mnf cordoba, argentina
+t:16646104
+k:mecanica deom service|julio a. roca 938, x5010 cordoba, argentina
+t:17346380
+k:varekai joyas - dinosaurio mall|rodriguez del busto 4086, x5009 cordoba, argentina
+t:17066970
+k:flor alpina|fray l. beltran stand 915. paseo rivera stand 140, manuel cardenosa esq, cordoba, argentina
+t:18554031
+k:supuesto|colanchanga 4831 casa 3, x5000 cordoba, argentina
+m:rulimoreno.rm@gmail.com
+k:lavadero jose de medeiros|jose de medeiros 5012, x5012 cordoba, argentina
+t:13777489
+k:libreria mafalda|italia 2230, x5008 cordoba, argentina
+t:16603714
+k:libreria caraffa|av. emilio caraffa 2286 loc 2, x5009 cordoba, argentina
+t:18607100
+k:artemisa libreria|av. emilio caraffa 2441, x5000epv cordoba, argentina
+t:15522300
+k:kiosco y libreria rosi|ricardo pedroni 2037, x5009gcu x5009gcu, cordoba, argentina
+t:16503354
+k:pandy store – tienda de bazar animado|david luque 1185, x5004 cordoba, argentina
+t:47504201
+m:pandystore2024@gmail.com
+k:seta bazar mercado norte|oncativo 50 mercado norte stand 141, x5000 cordoba, argentina
+t:16656532
+m:tienda@setabazar.com.ar
+k:importfull|luis de gongora 627, x5002 cordoba, argentina
+t:18103011
+m:redes.importfull@gmail.com
+k:aura home|av. leandro n. alem 300, x5001hyn cordoba, argentina
+t:17505227
+k:lo postigli villa libertador|congreso 5301, x5017 cordoba, argentina
+t:16221995
+k:kittos jugueteria|terminal nueva de cordoba jugueteria/kiosco, blvd. juan domingo peron 660 loc 14, x5000 cordoba, argentina
+t:17895444
+k:pinue - cosa de peques|luis braile 1606, x5014 cordoba, argentina
+t:16208197
+k:barraca|av. dr. arturo capdevila, ayacucho, x5001 cordoba, argentina
+t:18038112
+k:la rueda|av. juan b justo 3101, x5001 cordoba, argentina
+t:18954695
+k:manuela cocina|alem 835, b7150aii ayacucho, provincia de buenos aires, argentina
+t:94015393
+k:raices comidas caseras rotiseria|av. juan b justo 4628, x5019 cordoba, argentina
+t:16220538
+k:the garage service|av. armada argentina 269, x5016dfc cordoba, argentina
+t:12341761
+m:info@garageservice.com.ar
+k:taller frenos - abs y tren delantero, mecanica integral. 4l servicios|gregorio carreras 2225, x5009 cordoba, argentina
+t:12025227
+k:ros-man servicio automotor|malagueno 3022, x5014ddp cordoba, argentina
+t:16891787
+k:mecanica plaza hermanos|padre lozano 409, x5000 cordoba, argentina
+t:18520249
+k:equus merceria y disfraces|avenida ramon menendez pidal 3748, x5009 cordoba, argentina
+t:18723285
+k:ta te toys jugueteria|mariano larra 3619, x5009 cordoba, argentina
+t:16617296
+k:el refugio maxi kiosco-despensa|av. recta martinolli 8838, x5021hzx cordoba, argentina
+t:16795716
+k:carnes la excelencia|portal del jacaranda, av. recta martinolli 8819, x5021 hzl, cordoba, argentina
+t:16196976
+k:el trebol|manuel de falla 6900, x5147 cordoba, argentina
+t:17448412
+k:despensa los amigos # popurri libreria regaleria|av. ricardo rojas 8690, x5147 cordoba, argentina
+t:16627803
+k:tienda podium|chango mas, mauricio yadarola 1699, x5000 cordoba, argentina
+t:12516853
+m:ventas@tiendapodium.com.ar
+k:dosveintidos|9 de julio 68 piso 1, oficina 2, x5000 cordoba, argentina
+t:17305802
+m:dosveintidoscba@gmail.com
+k:ministerio de cooperativas y mutuales|27 de abril 172, x5000aed x5000aed, cordoba, argentina
+t:17578100
