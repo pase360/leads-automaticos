@@ -3404,3 +3404,101 @@ k:verduleria damian|bernardo o'higgins 3152, x5000 cordoba, argentina
 t:17360387
 k:verduleria y polleria richieri | ohiggins|bernardo o'higgins 3324, x5014 cordoba, argentina
 t:16963637
+k:colores y fragancias|jacinto de altolaguirre 1964, x5012kkf cordoba, argentina
+t:16598868
+k:kiosco "el gringo" – despensa|david luque 975, x5000ala cordoba, argentina
+t:15511679
+k:kiosco la pachulita 24hs|cnel. juan p. pringles 65, x5000aoa x5000aoa, cordoba, argentina
+t:17500979
+k:maxikiosco stop!|juan del campillo 106, x5000 cordoba, argentina
+t:17016336
+k:beauty plan - estetica y spa unisex|obispo oro 515, x5000hxm cordoba, argentina
+t:18063769
+m:bplantienda@gmail.com
+k:amarte centro de bienestar|la rioja 3879, x5000 cordoba, argentina
+t:17893338
+k:arwen belleza|vera y zarate 3131, x5009 cordoba, argentina
+t:16352020
+k:nuevo espacio estetica|av. monsenor pablo cabrera 2105, x5009 cordoba, argentina
+t:17661175
+k:spaziodecocordoba|gral. alvear 726, x5000ilp cordoba, argentina
+t:17608127
+k:salsy party cordoba - alquiler de sillas y mesas|ramon villafane 3063, x5014 cordoba, argentina
+t:16796997
+k:tapiceria de sonia|lescano ceballos 2873, linea 20, 27,21, x5014 cordoba, argentina
+t:15397889
+k:habittare|25 de mayo 940, x5001fna cordoba, argentina
+t:16634595
+k:lo’ postigli® [cofico]|juan del campillo 569, x5000gtk cordoba, argentina
+t:17116864
+k:panacleta panaderia y pasteleria|faustino allende 993, x5001 cordoba, argentina
+t:17585912
+k:frocca pasteleria|jose maria bedoya 830 urquiza y avellaneda, x5000 cordoba, argentina
+t:13024870
+k:kerrycopan – ᴘᴀꜱɪoɴ ᴀʀᴛᴇꜱᴀɴᴀʟ [alta cordoba]|jeronimo luis de cabrera 902, x5000gvt cordoba, argentina
+t:17276361
+k:carnes max|av. emilio caraffa 2710, x5008 cordoba, argentina
+t:17919482
+k:abastecimiento de carnes la victoria|la ramada 2308, x5009gnf x5009gnf, cordoba, argentina
+t:16073545
+k:la cabana|av. monsenor pablo cabrera 4209, x5008 cordoba, argentina
+t:18564024
+k:filomena & sangre azul joyas|av. 24 de septiembre 1170 loc 1, x5000 cordoba, argentina
+t:15054059
+m:info@sangreazuljoyas.com
+k:magenta joyas & relojes|belgrano 46, x5016 cordoba, argentina
+t:16664102
+m:damianmozetich@gmail.com
+k:casa ser mayorista plateria / fornitura|av. colon 350, x5022 cordoba, argentina
+t:12116255
+k:super flores|alejandro aguado 780, x5001aif cordoba, argentina
+t:16762968
+k:sanfor alimentos y bebidas|pablo, juan rodriguez 798, x5001 cordoba, argentina
+t:18190337
+k:kiosco namir 24hs|juan capistrano tissera 318, x5001dbh cordoba, argentina
+t:18625630
+k:lavadero morris|inocente carcano 323, x5000 cordoba, argentina
+t:17682443
+k:recreo rotiseria|mauricio yadarola 795 5001, x5001cxo cordoba, argentina
+t:16093577
+k:los 3 cerritos|trafalgar 230, x5001 cordoba, argentina
+t:17271620
+k:pizza de barrio|alto del tala 5650, x5017 cordoba, argentina
+t:17451143
+k:delicia express|parada renault, x5017 cordoba, argentina
+t:18144768
+k:k' rico|altos de chipion 5930 b°, x5000 cabildo, cordoba, argentina
+t:16745687
+k:grido helado|av. juan b justo 9817, x5019hye cordoba, argentina
+t:17585233
+k:nemo cafe|sta rosa 1030, x5000 cordoba, argentina
+t:13471588
+k:shiok coffee roasters|la tablada 367, x5000fei x5000fei, cordoba, argentina
+t:15726270
+k:ethiopia cafe: escuela de baristas y tostadero|gral. jose artigas 50, x5000jqq cordoba, argentina
+t:13739636
+k:pintureria pintoresco suc. sabattini|cordoba, argentina
+t:16609486
+k:antares [cordoba cerro]|av. rafael nunez 4226, x5000 cordoba, argentina
+t:33445326
+m:info@cervezaantares.com
+k:primo resto bar|luis jose de tejeda 4526, x5009ceu x5009ceu, cordoba, argentina
+t:18130567
+k:fauce|tristan malbran 3882, x5009 cordoba, argentina
+t:18171821
+k:ochy b cocktails|luis jose de tejeda 3961, x5009iya cordoba, argentina
+t:16776849
+k:farmacia lorenzatti|av. las malvinas 2995, x5012 abh, cordoba, argentina
+t:18966420
+m:farmacialorenzatti@gmail.com.ar
+k:difarma salud ii|jacinto de altolaguirre 2619, x5012kku cordoba, argentina
+m:onlinedifarma@gmail.com
+k:studio petra|gral. roman deheza 171, x5004bcc cordoba, argentina
+t:18518513
+m:studio.petra.petra@gmail.com
+k:fratelli calzados|bernardo de irigoyen 937, x5000 cordoba, argentina
+t:16412311
+k:cota|gral. roman deheza 63 2g, x5000 cordoba, argentina
+t:30491874
+k:central club|pedro feliciano cavia, damian garat esquina, x5000 cordoba, argentina
+t:12175917
