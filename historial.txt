@@ -3502,3 +3502,98 @@ k:cota|gral. roman deheza 63 2g, x5000 cordoba, argentina
 t:30491874
 k:central club|pedro feliciano cavia, damian garat esquina, x5000 cordoba, argentina
 t:12175917
+k:color plus pinturerias|italia & independencia, corral de bustos-ifflinger, cordoba, argentina
+t:62630571
+m:ventas@colorpluspinturerias.com
+k:pintureria capitan color|av. juan b justo 9943 loc 5, x5145 cordoba, argentina
+t:12438929
+k:standard 69|achaval rodriguez 244. galeria barrio locales 17 y 18, x5000 bkf, cordoba, argentina
+t:17719507
+k:gloton – ʙᴀʀ ᴅᴇ ᴄᴀʀɴᴇꜱ [guemes]|francisco n de laprida 273, x5000 cordoba, argentina
+t:17887368
+k:tokin sushi & ramen|galeria muy guemes, fructuoso rivera 260, x5000bof cordoba, argentina
+t:18354987
+k:fanfarron bodegon|fructuoso rivera 260, x5000bof cordoba, argentina
+t:17684603
+k:la turca|av. alem, gral. juan b. bustos 945, x5001 hyh, cordoba, argentina
+t:16824789
+k:popea fabrica de sandwich|juan de santiso y moscoso, x5001ddh cordoba, argentina
+t:16411267
+k:boun appetito|gino galeotti 757, x5000 cordoba, argentina
+t:16451216
+k:jamon y que ?|av. juan b justo, x5000 cordoba, argentina
+t:16195806
+k:hospital veterinario herriot 24hs|av. emilio olmos 488, x5000 cordoba, argentina
+t:17485050
+m:administracion@herriot.com.ar
+k:mac veterinaria|av. mahatma gandhi 680, x5000 cordoba, argentina
+t:16372137
+k:mac medicina animal cordoba|jorge luis borges 700, x5151 la calera, cordoba, argentina
+t:17473430
+k:complejo chateau|av. del piamonte, x5016 cordoba, argentina
+t:16986500
+k:ricos sabores reposteria artesanal|gral. juan jose viamonte 1348 depto 4, x5004 cordoba, argentina
+t:16000002
+k:car wash|buchardo 1654, x5000 cordoba, argentina
+t:16537245
+k:market guada|luis molinari romero 1390, x5000jdd cordoba, argentina
+t:13497771
+k:kiosco julieta|justo jose de urquiza 2701, x5001ftu cordoba, argentina
+t:12954593
+k:kiosco cinco esquinas|juan a. sarachaga 512, x5001amj cordoba, argentina
+t:16602311
+k:coconut - barrio jardin|mal paso 3232, x5000 cordoba, argentina
+t:18145294
+m:coconut_clothes@hotmail.com
+k:clotta - indumentaria femenina|av. pablo ricchieri 2872 loc 5, x5014 cordoba, argentina
+t:16176285
+m:clotta.fashionco@gmail.com
+k:gongo|bv elias yofre 1289, x5000bvf cordoba, argentina
+t:16135663
+k:elina oviedo showroom jardin|bv elias yofre 1143, x5000 cordoba, argentina
+t:13896465
+k:kiosco los 3 hermanitos|almte. guillermo brown 1686, x5010 awv, cordoba, argentina
+t:12526406
+k:maxikiosco despensa plan b|av. fuerza aerea argentina 2584, x5010 cordoba, argentina
+t:16174834
+k:drugstore ruta 20|av. fuerza aerea argentina 2417, x5010 cordoba, argentina
+t:18066380
+k:kiosco 3hnos 24hs|av. cjal. felipe belardinelli 3750, x5000aaa cordoba, argentina
+t:18577071
+k:panaderia la esquina del pan|enfermera clermont y, pje. dr. jose penna 5003, cordoba, argentina
+t:18113354
+k:ceres panaderia artesanal|dr. manuel podesta 2501, x5003 cordoba, argentina
+t:17486020
+k:celeste • sweet love • pasteleria|dr. pedro chutro 1203, x5000 cordoba, argentina
+t:17587779
+k:zoima 24hs el kiosco del gabi 2|montevideo 500, x5000axf cordoba, argentina
+t:12431429
+k:kiosco los dos hermanos sucursal 2 obispo salguero 160|obispo salguero 160, x5000iad cordoba, argentina
+t:17044952
+k:kiosco de diarios y revistas richieri|av. pablo ricchieri 3200, x5000 cordoba, argentina
+t:16844336
+k:kiosco la rotonda|celso barrios 920, x5016 cordoba, argentina
+m:agoos_wenzel@outlook.com
+k:nuevafarma|obispo salguero 778, x5000iap cordoba, argentina
+t:13163117
+k:farmacia anain|rondeau 624, x5000avn cordoba, argentina
+t:18596442
+k:farmacia moderna v|blvr. chacabuco 502, x5000iif cordoba, argentina
+m:consultas@redmoderna.com.ar
+k:no hay 2 sin 3|av. velez sarsfield 1440, x5000 cordoba, argentina
+t:16756938
+k:el club de la milanesa - nueva cordoba|blvr. chacabuco 895, x5000iii cordoba, argentina
+t:16840580
+k:panaderia en penarroya-pueblonuevo | panaderia la farola|c. feria, 2, 14200 penarroya-pueblonuevo, cordoba, espana
+m:yanire2008@gmail.com
+k:fixio|tte. gral. donato alvarez 7323 loc 2, x5022 cordoba, argentina
+t:18629869
+m:contacto@fixio.com
+k:bauhaus pintureria tecnica industrial|av. recta martinolli 8197, x5000 cordoba, argentina
+t:16325978
+k:casa d' todo - ferreteria y cerrajeria|tte. gral. donato alvarez 8340, x5022ifs cordoba, argentina
+t:18601010
+k:caseritas del norte urca|menendez pidal 3598, x5009 cordoba, argentina
+t:15115869
+k:farmacia del sanatorio [sucursal cerro]|av. pedro simon laplace 5749, x5021fpq cordoba, argentina
+t:12393841
