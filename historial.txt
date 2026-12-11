@@ -3597,3 +3597,111 @@ k:caseritas del norte urca|menendez pidal 3598, x5009 cordoba, argentina
 t:15115869
 k:farmacia del sanatorio [sucursal cerro]|av. pedro simon laplace 5749, x5021fpq cordoba, argentina
 t:12393841
+k:comidas de mi hogar|guasmara 210, x5885 villa de las rosas, cordoba, argentina
+t:17505041
+k:mundo sandwich|las, casi esquina libertad, c. las breas 30, x5885 villa de las rosas, cordoba, argentina
+t:18761946
+k:wald – ɢʏᴍ ᴢᴏɴᴇ|av. maipu 271, x5000 cordoba, argentina
+t:17483616
+k:evolution gym|lopez y planes 3032, x5000ent cordoba, argentina
+t:16793794
+k:full sport|av. maipu 265, x5000ibe cordoba, argentina
+t:17502559
+k:gimnasio - multiespacio|dr. federico padula 3544, x5000 cordoba, argentina
+t:17556953
+k:gran fuego - bazar del asador|octavio pinto 3018, x5000 cordoba, argentina
+t:12938346
+m:tiendagranfuego@gmail.com
+k:at home|puvr sold ramon angel cabrera 6820, x5003 cordoba, argentina
+t:12059918
+k:quedar de 10|italia 2003, x5008 kje, cordoba, argentina
+t:18819845
+k:sineta bazar mayorista|dr. pedro chutro 1345, x5003 cordoba, argentina
+t:16070607
+k:mercado natural cofico|jose antonio de sucre 1473, x5000jxg cordoba, argentina
+t:18092728
+k:distribuidora jeronimo - mayorista y minorista cofico|juan antonio lavalleja 816, x5000 cordoba, argentina
+t:12155449
+k:potro mobiliario|alejandro magarinos cervantes 890, x5000 x5001agh, cordoba, argentina
+t:13222539
+m:ventas@potromobiliario.com
+k:vanderbildt - espacio de diseno|boulevard castro barros 651, providencia, x5000htg cordoba, argentina
+t:12623513
+m:vanderbildtdeco@gmail.com
+k:muebleria vris-lu|av. colon 1600, x5003dcn x5003dcn, cordoba, argentina
+t:15550692
+k:ginevra|vera y zarate 2900 esquina, virgen de la merced, 5000 cordoba, argentina
+t:16117021
+k:el almacen de coco|av. velez sarsfield 56 local 13, x5000 cordoba, argentina
+t:17046334
+k:tolentina jardin - tienda de plantas y flores|buenos aires 1144, x5000cab cordoba, argentina
+t:16437970
+m:info@tolentinajardin.com
+k:vivero dottori|av. rogelio nores martinez 3082, x5000 cordoba, argentina
+t:17038396
+k:polirubro piscis|pje. holmberg, x5008 dza, cordoba, argentina
+t:18119300
+k:polirrubro lismir|justo jose de urquiza 4740, x5000 cordoba, argentina
+t:17312207
+k:mega import|buenos aires 330 loc 4, x5000 cordoba, argentina
+t:17051299
+k:distribuidora fenix|av. fuerza aerea argentina 2611, x5000 cordoba, argentina
+t:12044862
+k:lavadero m&b|menendez pidal 3936, x5000 cordoba, argentina
+t:17448805
+k:tanyi – ᴀsɪᴀɴ ᴄᴜɪsɪɴᴇ & ᴋᴏʀᴇᴀɴ ʙʙϙ|av. pablo ricchieri 3415, x5014 cordoba, argentina
+t:18000128
+m:tanyirestaurante@gmail.com
+k:argumento restaurante|celso barrios 1110, x5014 cordoba, argentina
+t:16311054
+m:info@argumentorestaurante.com
+k:linaje|copina 1389, x5014 cordoba, argentina
+t:16574307
+k:3 tomates - barrio jardin|bv elias yofre 885, x5016 cordoba, argentina
+t:16647908
+k:cosmos|felix olmedo 2247, x5000 cordoba, argentina
+t:17210314
+k:only today perfumeria y cosmetica natural|c. rodriguez marin, 21, centro, 14002 cordoba, espana
+m:ricardomasrod@gmail.com
+k:floreria las lilas|sta. ana 1612, x5000 cordoba, argentina
+t:16978521
+k:la pintureria|av. moreno 153, x5879aub la paz, cordoba, argentina
+t:17622782
+k:color max|x5184 capilla del monte, cordoba, argentina
+t:48562659
+k:pintureria en cordoba - pintecord|av. colon 5596, x5013 cordoba, argentina
+t:12497457
+k:+color | innovacion en recubrimientos|
+t:47639917
+k:optica rosu|aag, av. eugenia tapia de cruz 639, b1625 belen de escobar, provincia de buenos aires, argentina
+t:63693625
+m:opticarosu@gmail.com
+k:optica salud visual escobar|alberdi 320, b1625 belen de escobar, provincia de buenos aires, argentina
+t:84360482
+k:lutz ferrando|sarmiento 509, b1625 belen de escobar, provincia de buenos aires, argentina
+t:54837135
+k:achalay!|25 de mayo 1367, x5004fwo cordoba, argentina
+t:16311876
+k:el pollo de tres patas – ᴇʟ ᴍᴇᴊᴏʀ ᴘᴏʟʟᴏ ᴀ ʟᴀ ʟᴇɴᴀ [barrio general paz]|av. 24 de septiembre 1701, x5004ftu cordoba, argentina
+t:12134296
+k:genova restobar|roma 490, x5004 cordoba, argentina
+t:17496342
+k:lo de choca bodegon|av. 24 de septiembre 1606, x5004 cordoba, argentina
+t:18182723
+k:somos fragancias|
+t:17051108
+k:vivero los tulipanes|tomas de irobi 180, x5000 cordoba, argentina
+t:16421452
+m:ventas.lostulipanes@hotmail.com
+k:desayunos farfalla - desayunos sorpresa en cordoba|fray miguel de mojica, x5008 cordoba, argentina
+t:16980192
+k:gremial san martin - agtunc|esquina, avenida haya de la torre, av. rogelio nores martinez, cordoba, argentina
+m:informes@gremialsanmartin.org.ar
+k:federacion de asociaciones de trabajadores de la sanidad argentina (f.a.t.s.a.)|emc, cochabamba 940, x5004 x5004emc, cordoba, argentina
+t:40307264
+m:administracion@atsatdf.com.ar
+k:techo - cordoba|27 de abril 424, x5000aej cordoba, argentina
+t:16837064
+m:voluntariado.cordoba@techo.org
+k:brisas de esperanza asociacion civil|x5012 cordoba, argentina
+t:17463040
