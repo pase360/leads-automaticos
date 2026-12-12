@@ -10,9 +10,9 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from ddgs import DDGS
 from concurrent.futures import ThreadPoolExecutor
 
+SERPER_KEY = os.environ.get('SERPER_KEY', '').strip()
 ODOO_URL = os.environ.get('ODOO_URL', '').strip().rstrip('/')
 ODOO_DB = os.environ.get('ODOO_DB', '').strip()
 ODOO_USER = os.environ.get('ODOO_USER', '').strip()
@@ -34,7 +34,9 @@ MAX_BUSQUEDAS_COMERCIOS = 24
 MAX_BUSQUEDAS_INSTITUCIONES = 10
 POR_BUSQUEDA = 4
 HISTORIAL = 'historial.txt'
-BUSQUEDAS_WEB = [0]
+USO = 'serper_uso.txt'
+CREDITOS_SERPER = 2500
+AVISO_DESDE = 2000
 
 BARRIOS = [
     'Alberdi', 'Alto Alberdi', 'Alta Córdoba', 'Alto Verde', 'Altamira', 'Argüello', 'Ayacucho',
@@ -160,6 +162,19 @@ def ya_corrio_hoy():
         return False
 
 
+def leer_uso():
+    try:
+        with open(USO, encoding='utf-8') as f:
+            return int(f.read().strip() or 0)
+    except Exception:
+        return 0
+
+
+def guardar_uso(n):
+    with open(USO, 'w', encoding='utf-8') as f:
+        f.write(str(n) + chr(10))
+
+
 def normalizar_celular(raw, seguro=False):
     d = re.sub('[^0-9]', '', raw or '')
     if d.startswith('54'):
@@ -207,7 +222,7 @@ def mail_valido(e):
     local, _, dominio = el.partition('@')
     if not local or len(local) > 64 or '..' in el or '.' not in dominio:
         return False
-    if not re.fullmatch(r'[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}', el):
+    if not re.fullmatch(r'[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}', el):
         return False
     return not any(dominio == d or dominio.endswith('.' + d) for d in DOMINIOS_PLATAFORMA)
 
@@ -262,31 +277,20 @@ def leer_sitio(web):
     return paginas
 
 
-def elegir_mail(mails, web, nombre=''):
+def elegir_mail(mails, web):
     if not mails:
         return ''
     host = urllib.parse.urlparse(web if web.startswith('http') else 'http://' + web).netloc.lower()
-    host = host.replace('www.', '').split(':')[0]
-    tokens = [t for t in re.findall(r'[a-z0-9]+', norm(nombre)) if len(t) >= 4]
-
-    # Nunca aceptar un correo solo porque apareció en un snippet o en una página ajena.
-    # Debe coincidir con el dominio del sitio o contener el nombre del negocio.
-    propios = []
-    for item in mails:
-        m, contacto = item
-        local, _, dominio = m.lower().partition('@')
-        mismo_dominio = bool(host and (dominio == host or dominio.endswith('.' + host)))
-        coincide_nombre = any(t in local or t in dominio for t in tokens)
-        if mismo_dominio or coincide_nombre:
-            propios.append(item)
-    if not propios:
-        return ''
+    host = host.replace('www.', '')
+    marca = host.split('.')[0]
 
     def clave(item):
         m, contacto = item
-        return (puntaje_mail(m), 0 if contacto else 1)
+        local, _, dominio = m.lower().partition('@')
+        propio = 0 if (dominio == host or (len(marca) >= 4 and (marca in local or marca in dominio))) else 1
+        return (puntaje_mail(m), propio, 0 if contacto else 1)
 
-    return sorted(propios, key=clave)[0][0]
+    return sorted(mails, key=clave)[0][0]
 
 
 def enriquecer(l):
@@ -303,46 +307,46 @@ def enriquecer(l):
                 mails.extend((m, es_contacto) for m in m2)
         cands.sort(key=lambda x: 0 if x[1] else 1)
         cel = cands[0] if cands else ('', False)
-        return (cel[0], cel[1], elegir_mail(mails, l.get('web') or '', l.get('nombre') or ''))
+        return (cel[0], cel[1], elegir_mail(mails, l.get('web') or ''))
     except Exception:
         return ('', False, '')
 
 
-def buscar_web_gratis(q):
-    """Búsqueda web sin API key, créditos ni tarjeta mediante DuckDuckGo."""
-    ultimo_error = None
+gastadas = [0]
+
+
+def serper_maps(q):
+    cuerpo = json.dumps({'q': q, 'gl': 'ar', 'hl': 'es'}).encode('utf-8')
     for intento in range(3):
+        req = urllib.request.Request('https://google.serper.dev/maps', data=cuerpo,
+                                     headers={'X-API-KEY': SERPER_KEY, 'Content-Type': 'application/json'})
         try:
-            with DDGS() as buscador:
-                resultados = list(buscador.text(q, region='ar-es', safesearch='off', max_results=15))
-            BUSQUEDAS_WEB[0] += 1
-            lugares = []
-            for r in resultados:
-                titulo = (r.get('title') or '').strip()
-                url = (r.get('href') or r.get('url') or '').strip()
-                snippet = (r.get('body') or r.get('description') or '').strip()
-                if not titulo or not url.startswith(('http://', 'https://')):
-                    continue
-                host = urllib.parse.urlparse(url).netloc.lower()
-                if any(x in host for x in ('duckduckgo.com', 'google.com', 'bing.com')):
-                    continue
-                nums, mails = extraer(snippet)
-                lugares.append({
-                    'title': titulo,
-                    'website': url,
-                    'address': '',
-                    'phoneNumber': nums[0][0] if nums else '',
-                    'category': '',
-                    'snippet': snippet,
-                    'emails_snippet': mails,
-                })
-            print('DuckDuckGo: %d resultados para %s' % (len(lugares), q), flush=True)
-            return {'places': lugares}
-        except Exception as exc:
-            ultimo_error = exc
-            print('DuckDuckGo intento %d/3 falló para «%s»: %s' % (intento + 1, q, exc), flush=True)
-            time.sleep(2 * (intento + 1))
-    raise RuntimeError('DuckDuckGo no respondió después de 3 intentos para «%s»: %s' % (q, ultimo_error))
+            with urllib.request.urlopen(req, timeout=30) as r:
+                gastadas[0] += 1
+                return json.loads(r.read().decode('utf-8'))
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(3 * (intento + 1))
+                continue
+            try:
+                detalle = e.read(2000).decode('utf-8', errors='replace').strip()
+            except Exception:
+                detalle = ''
+            if SERPER_KEY:
+                detalle = detalle.replace(SERPER_KEY, '[OCULTA]')
+            detalle = re.sub(r'(?i)(x-api-key\s*[:=]\s*)[^,}\s]+', r'\1[OCULTA]', detalle)
+            if not detalle:
+                detalle = 'Serper no devolvió detalles adicionales.'
+            raise RuntimeError(
+                'Serper rechazó la búsqueda. HTTP %s. Consulta: %s. Respuesta: %s'
+                % (e.code, q, detalle[:1000])
+            )
+        except Exception as e:
+            if isinstance(e, (urllib.error.URLError, TimeoutError, ssl.SSLError)):
+                time.sleep(2)
+                continue
+            raise RuntimeError('Error inesperado al consultar Serper para «%s»: %s' % (q, e))
+    raise RuntimeError('No se pudo conectar con Serper.')
 
 
 def nombre_invalido(n):
@@ -370,7 +374,6 @@ def procesar(lugares, rubro, barrio, etiqueta, vistos, maximo, filtrar=True):
             'rubro': rubro,
             'barrio': barrio,
             'etiqueta': etiqueta,
-            'emails_snippet': p.get('emails_snippet') or [],
         }
         if etiqueta == 'GENERADOR' and filtrar and not es_institucion(l):
             continue
@@ -405,7 +408,7 @@ def buscar_comercios(vistos):
     for b, r in combos[:MAX_BUSQUEDAS_COMERCIOS]:
         if len(elegidos) >= TOTAL_COMERCIOS:
             break
-        d = buscar_web_gratis('%s en %s, %s' % (r, b, CIUDAD))
+        d = serper_maps('%s en %s, %s' % (r, b, CIUDAD))
         nuevos = procesar(d.get('places') or [], r, b, 'COMERCIO', vistos, POR_BUSQUEDA)
         elegidos.extend(nuevos)
         print('%s en %s: %d leads con celular o mail' % (r, b, len(nuevos)))
@@ -419,14 +422,14 @@ def buscar_instituciones(vistos):
     manuales = list(EMPRESAS_GRANDES)
     random.shuffle(manuales)
     for nombre in manuales[:2]:
-        d = buscar_web_gratis('%s %s' % (nombre, CIUDAD))
+        d = serper_maps('%s %s' % (nombre, CIUDAD))
         nuevos = procesar((d.get('places') or [])[:3], 'Empresa grande', CIUDAD.split(',')[0], 'GENERADOR', vistos, 1, False)
         elegidos.extend(nuevos)
         print('%s: %d leads con celular o mail' % (nombre, len(nuevos)))
     for t in tipos[:MAX_BUSQUEDAS_INSTITUCIONES]:
         if len(elegidos) >= TOTAL_INSTITUCIONES:
             break
-        d = buscar_web_gratis('%s en %s' % (t, CIUDAD))
+        d = serper_maps('%s en %s' % (t, CIUDAD))
         nuevos = procesar(d.get('places') or [], 'Institución: ' + t, CIUDAD.split(',')[0], 'GENERADOR', vistos, 2)
         elegidos.extend(nuevos)
         print('%s: %d leads con celular o mail' % (t, len(nuevos)))
@@ -496,7 +499,7 @@ class Odoo:
         print('Leads que ya existen en Odoo: %d' % len(vistos.items))
 
     def crear_lead(self, l, stage, tag):
-        nota = 'Fuente: búsqueda web gratuita DuckDuckGo | Rubro: %s | Búsqueda en: %s' % (l.get('rubro') or '', l.get('barrio') or '')
+        nota = 'Fuente: Google Maps | Rubro: %s | Búsqueda en: %s' % (l.get('rubro') or '', l.get('barrio') or '')
         if l.get('telefono'):
             nota += ' | Celular ' + ('confirmado por WhatsApp o formato celular' if l.get('tel_confirmado') else 'probable')
         vals = {
@@ -535,6 +538,8 @@ def principal():
     if EVENTO == 'schedule' and not DRY_RUN and ya_corrio_hoy():
         print('Hoy ya se cargaron los leads: no se repite.')
         return
+    if not SERPER_KEY:
+        sys.exit('Falta el secreto SERPER_KEY.')
     vistos = Vistos()
     cargar_historial(vistos)
     odoo = None
@@ -574,10 +579,16 @@ def principal():
 
     con_cel = len([l for l in leads if l.get('telefono')])
     con_mail = len([l for l in leads if l.get('email')])
-    resumen = 'Leads: %d armados (%d comercios, %d instituciones), %d con celular, %d con mail, %d cargados en Odoo, %d errores, %d consultas web gratuitas usadas.' % (
-        len(leads), len(comercios), len(instituciones), con_cel, con_mail, len(cargados), errores, BUSQUEDAS_WEB[0])
+    resumen = 'Leads: %d armados (%d comercios, %d instituciones), %d con celular, %d con mail, %d cargados en Odoo, %d errores, %d búsquedas de Serper usadas.' % (
+        len(leads), len(comercios), len(instituciones), con_cel, con_mail, len(cargados), errores, gastadas[0])
     if DRY_RUN:
         resumen += ' (modo prueba)'
+    else:
+        total = leer_uso() + gastadas[0]
+        guardar_uso(total)
+        resumen += ' Serper usadas en total: %d de %d.' % (total, CREDITOS_SERPER)
+        if total >= AVISO_DESDE:
+            resumen += ' ATENCIÓN: quedan pocos créditos de Serper. Revisá el saldo en serper.dev.'
     print(resumen)
     ruta = os.environ.get('GITHUB_STEP_SUMMARY')
     if ruta:
