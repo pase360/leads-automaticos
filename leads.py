@@ -319,9 +319,24 @@ def serper_maps(q):
             if e.code == 429:
                 time.sleep(3 * (intento + 1))
                 continue
-            raise RuntimeError('Serper rechazó la búsqueda (código %s). Revisá SERPER_KEY o si se acabaron los créditos.' % e.code)
-        except Exception:
-            time.sleep(2)
+            try:
+                detalle = e.read(2000).decode('utf-8', errors='replace').strip()
+            except Exception:
+                detalle = ''
+            if SERPER_KEY:
+                detalle = detalle.replace(SERPER_KEY, '[OCULTA]')
+            detalle = re.sub(r'(?i)(x-api-key\\s*[:=]\\s*)[^,}\\s]+', r'\\1[OCULTA]', detalle)
+            if not detalle:
+                detalle = 'Serper no devolvió detalles adicionales.'
+            raise RuntimeError(
+                'Serper rechazó la búsqueda. HTTP %s. Consulta: %s. Respuesta: %s'
+                % (e.code, q, detalle[:1000])
+            )
+        except Exception as e:
+            if isinstance(e, (urllib.error.URLError, TimeoutError, ssl.SSLError)):
+                time.sleep(2)
+                continue
+            raise RuntimeError('Error inesperado al consultar Serper para «%s»: %s' % (q, e))
     raise RuntimeError('No se pudo conectar con Serper.')
 
 
