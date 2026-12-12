@@ -262,20 +262,31 @@ def leer_sitio(web):
     return paginas
 
 
-def elegir_mail(mails, web):
+def elegir_mail(mails, web, nombre=''):
     if not mails:
         return ''
     host = urllib.parse.urlparse(web if web.startswith('http') else 'http://' + web).netloc.lower()
-    host = host.replace('www.', '')
-    marca = host.split('.')[0]
+    host = host.replace('www.', '').split(':')[0]
+    tokens = [t for t in re.findall(r'[a-z0-9]+', norm(nombre)) if len(t) >= 4]
+
+    # Nunca aceptar un correo solo porque apareció en un snippet o en una página ajena.
+    # Debe coincidir con el dominio del sitio o contener el nombre del negocio.
+    propios = []
+    for item in mails:
+        m, contacto = item
+        local, _, dominio = m.lower().partition('@')
+        mismo_dominio = bool(host and (dominio == host or dominio.endswith('.' + host)))
+        coincide_nombre = any(t in local or t in dominio for t in tokens)
+        if mismo_dominio or coincide_nombre:
+            propios.append(item)
+    if not propios:
+        return ''
 
     def clave(item):
         m, contacto = item
-        local, _, dominio = m.lower().partition('@')
-        propio = 0 if (dominio == host or (len(marca) >= 4 and (marca in local or marca in dominio))) else 1
-        return (puntaje_mail(m), propio, 0 if contacto else 1)
+        return (puntaje_mail(m), 0 if contacto else 1)
 
-    return sorted(mails, key=clave)[0][0]
+    return sorted(propios, key=clave)[0][0]
 
 
 def enriquecer(l):
@@ -284,7 +295,7 @@ def enriquecer(l):
         n = normalizar_celular(l.get('maps_tel'), False)
         if n:
             cands.append(n)
-        mails = [(m, False) for m in (l.get('emails_snippet') or [])]
+        mails = []
         if l.get('web'):
             for texto, es_contacto in leer_sitio(l['web']):
                 c2, m2 = extraer(texto)
@@ -292,7 +303,7 @@ def enriquecer(l):
                 mails.extend((m, es_contacto) for m in m2)
         cands.sort(key=lambda x: 0 if x[1] else 1)
         cel = cands[0] if cands else ('', False)
-        return (cel[0], cel[1], elegir_mail(mails, l.get('web') or ''))
+        return (cel[0], cel[1], elegir_mail(mails, l.get('web') or '', l.get('nombre') or ''))
     except Exception:
         return ('', False, '')
 
