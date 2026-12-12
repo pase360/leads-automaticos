@@ -207,7 +207,7 @@ def mail_valido(e):
     local, _, dominio = el.partition('@')
     if not local or len(local) > 64 or '..' in el or '.' not in dominio:
         return False
-    if not re.fullmatch(r'[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}', el):
+    if not re.fullmatch(r'[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}', el):
         return False
     return not any(dominio == d or dominio.endswith('.' + d) for d in DOMINIOS_PLATAFORMA)
 
