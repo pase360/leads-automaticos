@@ -10,9 +10,9 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+from ddgs import DDGS
 from concurrent.futures import ThreadPoolExecutor
 
-SERPER_KEY = os.environ.get('SERPER_KEY', '').strip()
 ODOO_URL = os.environ.get('ODOO_URL', '').strip().rstrip('/')
 ODOO_DB = os.environ.get('ODOO_DB', '').strip()
 ODOO_USER = os.environ.get('ODOO_USER', '').strip()
@@ -34,9 +34,7 @@ MAX_BUSQUEDAS_COMERCIOS = 24
 MAX_BUSQUEDAS_INSTITUCIONES = 10
 POR_BUSQUEDA = 4
 HISTORIAL = 'historial.txt'
-USO = 'serper_uso.txt'
-CREDITOS_SERPER = 2500
-AVISO_DESDE = 2000
+BUSQUEDAS_WEB = [0]
 
 BARRIOS = [
     'Alberdi', 'Alto Alberdi', 'Alta Córdoba', 'Alto Verde', 'Altamira', 'Argüello', 'Ayacucho',
@@ -299,7 +297,7 @@ def enriquecer(l):
         n = normalizar_celular(l.get('maps_tel'), False)
         if n:
             cands.append(n)
-        mails = []
+        mails = [(m, False) for m in (l.get('emails_snippet') or [])]
         if l.get('web'):
             for texto, es_contacto in leer_sitio(l['web']):
                 c2, m2 = extraer(texto)
@@ -312,41 +310,41 @@ def enriquecer(l):
         return ('', False, '')
 
 
-gastadas = [0]
-
-
-def serper_maps(q):
-    cuerpo = json.dumps({'q': q, 'gl': 'ar', 'hl': 'es'}).encode('utf-8')
+def buscar_web_gratis(q):
+    """Búsqueda web sin API key, créditos ni tarjeta mediante DuckDuckGo."""
+    ultimo_error = None
     for intento in range(3):
-        req = urllib.request.Request('https://google.serper.dev/maps', data=cuerpo,
-                                     headers={'X-API-KEY': SERPER_KEY, 'Content-Type': 'application/json'})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                gastadas[0] += 1
-                return json.loads(r.read().decode('utf-8'))
-        except urllib.error.HTTPError as e:
-            if e.code == 429:
-                time.sleep(3 * (intento + 1))
-                continue
-            try:
-                detalle = e.read(2000).decode('utf-8', errors='replace').strip()
-            except Exception:
-                detalle = ''
-            if SERPER_KEY:
-                detalle = detalle.replace(SERPER_KEY, '[OCULTA]')
-            detalle = re.sub(r'(?i)(x-api-key\s*[:=]\s*)[^,}\s]+', r'\1[OCULTA]', detalle)
-            if not detalle:
-                detalle = 'Serper no devolvió detalles adicionales.'
-            raise RuntimeError(
-                'Serper rechazó la búsqueda. HTTP %s. Consulta: %s. Respuesta: %s'
-                % (e.code, q, detalle[:1000])
-            )
-        except Exception as e:
-            if isinstance(e, (urllib.error.URLError, TimeoutError, ssl.SSLError)):
-                time.sleep(2)
-                continue
-            raise RuntimeError('Error inesperado al consultar Serper para «%s»: %s' % (q, e))
-    raise RuntimeError('No se pudo conectar con Serper.')
+            with DDGS() as buscador:
+                resultados = list(buscador.text(q, region='ar-es', safesearch='off', max_results=15))
+            BUSQUEDAS_WEB[0] += 1
+            lugares = []
+            for r in resultados:
+                titulo = (r.get('title') or '').strip()
+                url = (r.get('href') or r.get('url') or '').strip()
+                snippet = (r.get('body') or r.get('description') or '').strip()
+                if not titulo or not url.startswith(('http://', 'https://')):
+                    continue
+                host = urllib.parse.urlparse(url).netloc.lower()
+                if any(x in host for x in ('duckduckgo.com', 'google.com', 'bing.com')):
+                    continue
+                nums, mails = extraer(snippet)
+                lugares.append({
+                    'title': titulo,
+                    'website': url,
+                    'address': '',
+                    'phoneNumber': nums[0][0] if nums else '',
+                    'category': '',
+                    'snippet': snippet,
+                    'emails_snippet': mails,
+                })
+            print('DuckDuckGo: %d resultados para %s' % (len(lugares), q), flush=True)
+            return {'places': lugares}
+        except Exception as exc:
+            ultimo_error = exc
+            print('DuckDuckGo intento %d/3 falló para «%s»: %s' % (intento + 1, q, exc), flush=True)
+            time.sleep(2 * (intento + 1))
+    raise RuntimeError('DuckDuckGo no respondió después de 3 intentos para «%s»: %s' % (q, ultimo_error))
 
 
 def nombre_invalido(n):
@@ -374,6 +372,7 @@ def procesar(lugares, rubro, barrio, etiqueta, vistos, maximo, filtrar=True):
             'rubro': rubro,
             'barrio': barrio,
             'etiqueta': etiqueta,
+            'emails_snippet': p.get('emails_snippet') or [],
         }
         if etiqueta == 'GENERADOR' and filtrar and not es_institucion(l):
             continue
@@ -408,7 +407,7 @@ def buscar_comercios(vistos):
     for b, r in combos[:MAX_BUSQUEDAS_COMERCIOS]:
         if len(elegidos) >= TOTAL_COMERCIOS:
             break
-        d = serper_maps('%s en %s, %s' % (r, b, CIUDAD))
+        d = buscar_web_gratis('%s en %s, %s' % (r, b, CIUDAD))
         nuevos = procesar(d.get('places') or [], r, b, 'COMERCIO', vistos, POR_BUSQUEDA)
         elegidos.extend(nuevos)
         print('%s en %s: %d leads con celular o mail' % (r, b, len(nuevos)))
@@ -499,7 +498,7 @@ class Odoo:
         print('Leads que ya existen en Odoo: %d' % len(vistos.items))
 
     def crear_lead(self, l, stage, tag):
-        nota = 'Fuente: Google Maps | Rubro: %s | Búsqueda en: %s' % (l.get('rubro') or '', l.get('barrio') or '')
+        nota = 'Fuente: búsqueda web gratuita DuckDuckGo | Rubro: %s | Búsqueda en: %s' % (l.get('rubro') or '', l.get('barrio') or '')
         if l.get('telefono'):
             nota += ' | Celular ' + ('confirmado por WhatsApp o formato celular' if l.get('tel_confirmado') else 'probable')
         vals = {
@@ -538,8 +537,6 @@ def principal():
     if EVENTO == 'schedule' and not DRY_RUN and ya_corrio_hoy():
         print('Hoy ya se cargaron los leads: no se repite.')
         return
-    if not SERPER_KEY:
-        sys.exit('Falta el secreto SERPER_KEY.')
     vistos = Vistos()
     cargar_historial(vistos)
     odoo = None
@@ -579,16 +576,10 @@ def principal():
 
     con_cel = len([l for l in leads if l.get('telefono')])
     con_mail = len([l for l in leads if l.get('email')])
-    resumen = 'Leads: %d armados (%d comercios, %d instituciones), %d con celular, %d con mail, %d cargados en Odoo, %d errores, %d búsquedas de Serper usadas.' % (
-        len(leads), len(comercios), len(instituciones), con_cel, con_mail, len(cargados), errores, gastadas[0])
+    resumen = 'Leads: %d armados (%d comercios, %d instituciones), %d con celular, %d con mail, %d cargados en Odoo, %d errores, %d consultas web gratuitas usadas.' % (
+        len(leads), len(comercios), len(instituciones), con_cel, con_mail, len(cargados), errores, BUSQUEDAS_WEB[0])
     if DRY_RUN:
         resumen += ' (modo prueba)'
-    else:
-        total = leer_uso() + gastadas[0]
-        guardar_uso(total)
-        resumen += ' Serper usadas en total: %d de %d.' % (total, CREDITOS_SERPER)
-        if total >= AVISO_DESDE:
-            resumen += ' ATENCIÓN: quedan pocos créditos de Serper. Revisá el saldo en serper.dev.'
     print(resumen)
     ruta = os.environ.get('GITHUB_STEP_SUMMARY')
     if ruta:
