@@ -325,7 +325,7 @@ def serper_maps(q):
                 detalle = ''
             if SERPER_KEY:
                 detalle = detalle.replace(SERPER_KEY, '[OCULTA]')
-            detalle = re.sub(r'(?i)(x-api-key\\s*[:=]\\s*)[^,}\\s]+', r'\\1[OCULTA]', detalle)
+            detalle = re.sub(r'(?i)(x-api-key\s*[:=]\s*)[^,}\s]+', r'\1[OCULTA]', detalle)
             if not detalle:
                 detalle = 'Serper no devolvió detalles adicionales.'
             raise RuntimeError(
