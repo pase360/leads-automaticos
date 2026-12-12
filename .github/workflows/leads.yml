@@ -1,6 +1,9 @@
 name: Generar leads
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     - cron: '17 11 * * *'
     - cron: '47 12 * * *'
@@ -23,6 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validar sintaxis
+        run: python -m py_compile leads.py
       - name: Generar y cargar leads
         run: python leads.py
         env:
@@ -36,7 +41,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           EVENTO: ${{ github.event_name }}
-          DRY_RUN: ${{ github.event.inputs.prueba == 'true' && '1' || '0' }}
+          DRY_RUN: ${{ (github.event_name == 'push' || github.event.inputs.prueba == 'true') && '1' || '0' }}
       - name: Guardar historial
         if: always()
         run: |
