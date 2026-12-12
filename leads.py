@@ -532,13 +532,9 @@ def avisar(texto):
 
 def principal():
     if DRY_RUN:
-        # Prueba acotada: pocas consultas, sin crear leads ni consumir el cupo normal.
-        global MAX_BUSQUEDAS_COMERCIOS, MAX_BUSQUEDAS_INSTITUCIONES, TOTAL_COMERCIOS, TOTAL_INSTITUCIONES
-        MAX_BUSQUEDAS_COMERCIOS = min(MAX_BUSQUEDAS_COMERCIOS, 3)
-        MAX_BUSQUEDAS_INSTITUCIONES = min(MAX_BUSQUEDAS_INSTITUCIONES, 2)
-        TOTAL_COMERCIOS = min(TOTAL_COMERCIOS, 5)
-        TOTAL_INSTITUCIONES = min(TOTAL_INSTITUCIONES, 2)
-        print('PRUEBA ACOTADA: máximo 5 comercios y 2 instituciones; no se escribe en Odoo.', flush=True)
+        # La prueba usa el mismo objetivo de producción: 45 comercios + 5 instituciones.
+        # Solo se desactiva la escritura en Odoo; no se reduce la muestra.
+        print('PRUEBA COMPLETA: objetivo de hasta 45 comercios y 5 instituciones; no se escribe en Odoo.', flush=True)
     if EVENTO == 'schedule' and not DRY_RUN and ya_corrio_hoy():
         print('Hoy ya se cargaron los leads: no se repite.')
         return
