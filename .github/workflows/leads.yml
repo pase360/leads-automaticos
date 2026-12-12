@@ -26,13 +26,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Instalar buscador gratuito
-        run: pip install 'ddgs>=9.0.0'
       - name: Validar sintaxis
         run: python -m py_compile leads.py
       - name: Generar y cargar leads
         run: python leads.py
         env:
+          SERPER_KEY: ${{ secrets.SERPER_KEY }}
           ODOO_URL: ${{ secrets.ODOO_URL }}
           ODOO_DB: ${{ secrets.ODOO_DB }}
           ODOO_USER: ${{ secrets.ODOO_USER }}
