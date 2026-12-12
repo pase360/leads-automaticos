@@ -207,14 +207,23 @@ def puntaje_mail(m):
 
 
 def mail_valido(e):
-    el = e.lower()
+    el = (e or '').lower().strip(".,;:()[]{}<>'\"")
+    if not el or el.count('@') != 1:
+        return False
+    if any(x in el for x in (
+        'sentry', 'wixpress', 'example', 'ejemplo', 'schema.org', 'noreply',
+        'no-reply', 'donotreply', 'webmaster', 'postmaster', 'duckduckgo',
+        'domain.com', 'tuemail', 'tucorreo', 'tunegocio', 'tuempresa',
+        'usuario@', 'nombre@', 'email@', 'test@', 'prueba@'
+    )):
+        return False
     if el.endswith(('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.js', '.css', '.woff', '.ico')):
         return False
-    malos = ['sentry', 'wixpress', 'example', 'schema.org', 'noreply', 'no-reply', 'donotreply',
-             'webmaster', 'postmaster', 'duckduckgo', 'domain.com', 'tuemail', 'email@']
-    if any(x in el for x in malos):
+    local, _, dominio = el.partition('@')
+    if not local or len(local) > 64 or '..' in el or '.' not in dominio:
         return False
-    dominio = el.split('@')[-1]
+    if not re.fullmatch(r'[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}', el):
+        return False
     return not any(dominio == d or dominio.endswith('.' + d) for d in DOMINIOS_PLATAFORMA)
 
 
@@ -263,7 +272,7 @@ def leer_sitio(web):
             if urllib.parse.urlparse(u).netloc == host and u != web and u not in enlaces:
                 enlaces.append(u)
     paginas = [(base, False)]
-    for u in enlaces[:2]:
+    for u in enlaces[:5]:
         paginas.append((http_leer(u), True))
     return paginas
 
