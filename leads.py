@@ -160,19 +160,6 @@ def ya_corrio_hoy():
         return False
 
 
-def leer_uso():
-    try:
-        with open(USO, encoding='utf-8') as f:
-            return int(f.read().strip() or 0)
-    except Exception:
-        return 0
-
-
-def guardar_uso(n):
-    with open(USO, 'w', encoding='utf-8') as f:
-        f.write(str(n) + chr(10))
-
-
 def normalizar_celular(raw, seguro=False):
     d = re.sub('[^0-9]', '', raw or '')
     if d.startswith('54'):
@@ -421,14 +408,14 @@ def buscar_instituciones(vistos):
     manuales = list(EMPRESAS_GRANDES)
     random.shuffle(manuales)
     for nombre in manuales[:2]:
-        d = serper_maps('%s %s' % (nombre, CIUDAD))
+        d = buscar_web_gratis('%s %s' % (nombre, CIUDAD))
         nuevos = procesar((d.get('places') or [])[:3], 'Empresa grande', CIUDAD.split(',')[0], 'GENERADOR', vistos, 1, False)
         elegidos.extend(nuevos)
         print('%s: %d leads con celular o mail' % (nombre, len(nuevos)))
     for t in tipos[:MAX_BUSQUEDAS_INSTITUCIONES]:
         if len(elegidos) >= TOTAL_INSTITUCIONES:
             break
-        d = serper_maps('%s en %s' % (t, CIUDAD))
+        d = buscar_web_gratis('%s en %s' % (t, CIUDAD))
         nuevos = procesar(d.get('places') or [], 'Institución: ' + t, CIUDAD.split(',')[0], 'GENERADOR', vistos, 2)
         elegidos.extend(nuevos)
         print('%s: %d leads con celular o mail' % (t, len(nuevos)))
