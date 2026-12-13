@@ -3705,3 +3705,93 @@ t:16837064
 m:voluntariado.cordoba@techo.org
 k:brisas de esperanza asociacion civil|x5012 cordoba, argentina
 t:17463040
+k:malabia outlet|independencia 868, x5000 cordoba, argentina
+t:12490268
+k:nevermind|menendez pidal 3825, x5009 cordoba, argentina
+t:17411322
+k:dioso secondhand|jose barros pazos 2779, x5009 cordoba, argentina
+t:17026248
+k:amur showroom|marcos sastre 1188 loc d, x5000 cordoba, argentina
+t:16872750
+k:africa – ɢʏᴍ [general paz]|gral. roman deheza 63, x5000 cordoba, argentina
+t:17629300
+k:nation – un club de entrenamiento|catamarca 1240, x5004flp cordoba, argentina
+t:12323511
+k:fitnet gym|av. 24 de septiembre 946, x5004 ftf, cordoba, argentina
+t:17555570
+k:qivox smart gym - oncativo|oncativo 815, x5004fhg cordoba, argentina
+t:15200401
+k:n&co by uncafe|bv elias yofre 1050 1er piso oficina 1/2/3, x5000 cordoba, argentina
+t:17038894
+k:la vereda de achaval - cafe de especialidad|obispo trejo 805, x5000 cordoba, argentina
+t:16752118
+k:muebleria ami|centro, catamarca 127, x5000euc cordoba, argentina
+t:16637193
+k:colchoneria san vicente|av. maipu 695, x5000ibm cordoba, argentina
+t:16795748
+k:amoblamientos estancor|av. maipu 461, x5000 cordoba, argentina
+t:12170116
+k:verduleria y despensa isabela|av. colon 1684, x5000dcn cordoba, argentina
+t:16720889
+k:verduleria y fruteria "la tizana"|sta fe 346, x5000 cordoba, argentina
+t:17673394
+k:veterinaria a domicilio - juvetis|25 de mayo 1567, x5000 cordoba, argentina
+t:16851364
+k:medical vet|fray mamerto esquiu 329, x5000 cordoba, argentina
+t:15455183
+k:veterinaria dario suaste|av. 24 de septiembre 830, x5000 cordoba, argentina
+t:16145980
+k:lima – clinica veterinaria|lima 1016, x5900 cordoba, argentina
+t:18722600
+k:mariano max sucursal velez sarfield|av. velez sarsfield 4051, x5000 cordoba, argentina
+t:18945273
+k:maria antonieta cerro|luis jose de tejeda 4575, x5009 ceu, cordoba, argentina
+t:17515503
+k:el rey del colchon [cerro de las rosas - outlet premium]|av. rafael nunez 3941, x5003 cordoba, argentina
+t:16411355
+k:la parrilla|dino mall, rodriguez del busto 4086, x5000 cordoba, argentina
+t:18648710
+k:vidon – ʙᴀʀ [alta cordoba]|mariano fragueiro 2185, x5001 gci, cordoba, argentina
+t:13655208
+k:cantina don carlos|isabel la catolica 1032, x5000 cordoba, argentina
+t:18560480
+k:tagle outfit|yunyent 5732 b° quebrada de las rosas, 5003 cordoba, argentina
+t:16148874
+k:amarsana|la tablada 6355 piso 3, x5003 cordoba, argentina
+t:16518100
+k:mor.showroom|chacras de la villa, x5105 villa allende, cordoba, argentina
+t:16311906
+k:la boutique|rio de janeiro 1725, x5009 villa allende, cordoba, argentina
+t:16362785
+k:carniceria super mario|f. de toledo pimentel 499, x5008 dqd, cordoba, argentina
+t:17362313
+k:rutisa|manzana 14 lote 11 hogar clase media barrio marques de sobremonte, x5008, cordoba, argentina
+t:18971157
+k:modas marques|tomas de irobi 621, x5008dag cordoba, argentina
+t:17042348
+k:dietetica cedron|bacacay 3385, x5000 cordoba, argentina
+t:12380851
+k:tiendas eatwell - dino mall alto verde|rodriguez del busto 4086, x5009dyj cordoba, argentina
+t:17017319
+k:dietetica mirmax tienda saludable|jose antonio de goyechea 3229, x5008 cordoba, argentina
+t:16812262
+k:bunyar - rincon natural|x5000asf cordoba ar, blvd. pres. dr. arturo u. illia 651, x5000 asf, argentina
+t:16629073
+k:floreria san cayetano|av. 9 de septiembre 3848, san francisco, cordoba, argentina
+t:64688576
+k:veterinaria amevet|francisco n de laprida 1613, x5000 cordoba, argentina
+t:12164164
+k:veterinaria canitas|27 de abril 1174, x5000aex cordoba, argentina
+t:16511141
+k:veterinaria india|av. colon 2663, x5003dck cordoba, argentina
+t:16237074
+k:veterinaria a domicilio lg|la rioja 1000, x5000 cordoba, argentina
+t:13415593
+k:lume beauty center|jose roque funes 1461, x5000 cordoba, argentina
+t:17677258
+k:camila beauty studio|hector alvarez igarzabal 1010 ofi 1, x5009 cordoba, argentina
+t:17355966
+k:estetica del mar|luis jose de tejeda 3911 ofi 4 p.a, x5008 cordoba, argentina
+t:16148337
+k:kantine alta cordoba|juan a. sarachaga 714, x5001amp cordoba, argentina
+t:12296880
