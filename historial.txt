@@ -3795,3 +3795,95 @@ k:estetica del mar|luis jose de tejeda 3911 ofi 4 p.a, x5008 cordoba, argentina
 t:16148337
 k:kantine alta cordoba|juan a. sarachaga 714, x5001amp cordoba, argentina
 t:12296880
+k:verduleria rye|san jeronimo 372, x5000 cordoba, argentina
+t:18179056
+k:golden - verduras|rosario de sta. fe 335, x5000 cordoba, argentina
+t:17345398
+k:el abasto|237, obispo salguero centro, x5000 cordoba, argentina
+t:17026136
+k:verduleria y fruteria luna|av. poeta leopoldo lugones 178, x5000hzo cordoba, argentina
+t:18750474
+k:gamix pintureria|mariano fragueiro 3101, x5001 cordoba, argentina
+t:12927949
+k:pintureria en cordoba - pintecord|av. juan b justo 3991, x5000 cordoba, argentina
+t:12199810
+k:guacamole - alta cordoba|av. roque saenz pena 1533, x5000ksm x5000ksn, cordoba, argentina
+t:13725428
+k:lomo lomo|mariano fragueiro 2054, x5001gch cordoba, argentina
+t:12429501
+k:coco shoes|jose echenique 2035, x5000 cordoba, argentina
+t:18670627
+k:fabrica de calzados ferrari|la cordillera 4536, x5009ejy cordoba, argentina
+t:18001868
+k:daniela sanchez shoes|juan de avila y zarate 2048 ofi 5, x5000 cordoba, argentina
+t:18651814
+k:wishful|av. velez sarsfield 3575, x5016 cordoba, argentina
+t:13052306
+k:la colon polirrubro|sta fe 697, x5000jro cordoba, argentina
+t:17673757
+k:pandereta|santiago derqui 26 loc 3, x5105 villa allende, cordoba, argentina
+t:49415530
+k:jp jugueteria casa central|9 de julio 267 loc 5, x5000eme cordoba, argentina
+t:17470370
+k:giro didactico|av. velez sarsfield 361 local 348 patio olmos, centro, x5000ato cordoba, argentina
+t:38432709
+k:enigma perfumeria|25 de mayo 77, x5019 eha, cordoba, argentina
+t:18111492
+k:hyro – perfumeria, belleza y hogar|corrientes 1764, x5000 cordoba, argentina
+t:18188481
+k:millanel cosmetica|av. amadeo sabattini 1871 sur, x5014 cordoba, argentina
+t:62026128
+k:la carlina|san jeronimo 2912, x5006 cordoba, argentina
+t:12097178
+k:lo de jacinto|san jeronimo 3040, x5006ikj cordoba, argentina
+t:17124215
+k:pizzita|san jeronimo 2300, x5006 cordoba, argentina
+t:17035588
+k:viejo lobo parrilla|av. 24 de septiembre 1205, x5004ftk cordoba, argentina
+t:13169968
+k:maidana libros srl|dean funes 199, x5000aae cordoba, argentina
+t:12644450
+k:libreria punto centro|san jeronimo 270 loc 11 y 12, x5000 cordoba, argentina
+t:17664903
+k:pencilbag mayorista|buenos aires 398, x5000 cordoba, argentina
+t:17082616
+k:libreria cristiana la antorcha|jose antonio de sucre 384 pb, x5000eme cordoba, argentina
+t:12459570
+k:farmacias red sucursal cerro|av. rafael nunez 3686, x5009 cordoba, argentina
+t:15425477
+k:todos los libros|mariano fragueiro 2217, x5001gck cordoba, argentina
+t:17536414
+k:artemisa libreria|justo jose de urquiza 1525, x5000 cordoba, argentina
+t:15227599
+k:saphirus cordoba - punto aroma|entre rios 440, x5000ajj cordoba, argentina
+t:16604416
+k:cleaniq perfumeria y limpieza|republica del libano 1595, x5001hlc x5001hlc, cordoba, argentina
+t:17076511
+k:aromatiza tu vida|francisco de toledo no1242, x5000 cordoba, argentina
+t:16832358
+k:optica carreras|la paz 80, x5149 saldan, cordoba, argentina
+t:18661016
+k:optica integral|rivera indarte 431, x5000jai cordoba, argentina
+t:16212764
+k:optica arguello norte|tte. gral. donato alvarez 8181, x5022 cordoba, argentina
+t:18187834
+k:optica blent|galeria rex centro, rivera indarte 163 loc 8, x5000 jac, cordoba, argentina
+t:16163085
+k:barbicook|chubut 121 loc 1, x5000 cordoba, argentina
+t:13478900
+k:la pasteleria de dan|manuel cardenosa 2655, x5000 cordoba, argentina
+t:16817047
+k:boulevard cordoba|av. cordoba 3502, c1188aao cdad. autonoma de buenos aires, argentina
+t:37623231
+k:cualquier momento* – cafe & deli|la rioja 572 loc 1, x5000 cordoba, argentina
+t:17716357
+k:dietetica animi|av. velez sarsfield 994, x5000 cordoba, argentina
+t:18592082
+k:el mercadito natural|friuli 1996, x5000 cordoba, argentina
+t:13288892
+k:avena & miel|av. velez sarsfield 3537, x5016gdr cordoba, argentina
+t:16312325
+k:nutrilev - mercado natural|san jose de calasanz 33, x5000lha cordoba, argentina
+t:85684747
+k:asociacion de los docentes e investigadores universitarios de cordoba|avenida haya de la torre, av. rogelio nores martinez &, cordoba, argentina
+t:18653911
