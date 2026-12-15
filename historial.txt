@@ -3887,3 +3887,101 @@ k:nutrilev - mercado natural|san jose de calasanz 33, x5000lha cordoba, argentin
 t:85684747
 k:asociacion de los docentes e investigadores universitarios de cordoba|avenida haya de la torre, av. rogelio nores martinez &, cordoba, argentina
 t:18653911
+k:llanos sucursal hiper construccion libertad lugones|y cardenosa, fray luis beltran, 5008 cordoba, argentina
+t:16529953
+k:ciciliani collections. muebles de exterior alta gama. argentina|gabino coria penaloza 3080, x5008 bjr, cordoba, argentina
+t:13566644
+k:novo cordoba. - muebles a medida - cielorasos pvc - construccion seco - steel frame|12 de octubre 2701, x5000 cordoba, argentina
+t:16564644
+k:renovar|av. castro barros 1085, x5000 cordoba, argentina
+t:16628469
+k:pretoria woodshop|pje. augusto ballerini 1159, x5000fta cordoba, argentina
+t:18589040
+k:muebleria papa|av. san martin 1054, x5963 villa del rosario, cordoba, argentina
+t:73424167
+k:el rincon rotiseria|aaron castellanos 2112, x5011bmf cordoba, argentina
+t:16897277
+k:rotiseria dorian|cordoba, argentina
+t:16629058
+k:rotiseria copito|aviador valenti 730, x5002 cordoba, argentina
+t:16497799
+k:alta pinta|armengol tecera 217, x5004 x5003gie, cordoba, argentina
+t:18587766
+k:la suprema|maracaibo 220, x5001dgf cordoba, argentina
+t:15945808
+k:abastecimiento los martinez|republica de siria 1330, x5001hmz cordoba, argentina
+t:17110049
+k:frigorifico bustos y beltran s.a|cordoba, rn9 3543, x5145 juarez celman, cordoba, argentina
+t:12257369
+k:kiosco leon🦁|antonio arcos, f. lopez correa y, cordoba, argentina
+t:16528315
+k:mym pinturerias|dr. manuel lucero 692, x5001 ann, cordoba, argentina
+t:16322680
+k:pintureria fantini|bv. los granaderos 2308, x5008 cordoba, argentina
+t:16313425
+k:mix pinturerias|av. velez sarsfield 656, x5000jjt x5000jjt, cordoba, argentina
+t:26717785
+k:super sano dietetica|bv. los granaderos 1646, x5008 cordoba, argentina
+t:17012186
+k:dietetica raices un habito para tu vida|dr. arturo capdevila 1907 loc 10, x2012 cordoba, argentina
+t:12907829
+k:dietetica puravida|buenos aires 1171, x5000 cordoba, argentina
+t:16411906
+k:mixraices dietetica|clementina quenel 1040, x5019 cordoba, argentina
+t:13567044
+k:decor inter s amoblamientos|av. cdad. de valparaiso 3097, x5000 cordoba, argentina
+t:16644604
+k:dloreamoblamiento|jose antonio cabrera 5108, x5123 cordoba, argentina
+t:16961774
+k:alb amoblamientos s.r.l_ amoblamientos de cocina . muebles de cocina.|gral. alvear 573, x5021eak cordoba, argentina
+t:16740573
+k:multiexpres|av. amadeo sabattini 4376, x5006 kqv, cordoba, argentina
+t:16368728
+k:decorato|obispo trejo 1073, x5000 cordoba, argentina
+t:16540521
+k:estoy mirando hogar y deco|obispo trejo 846, x5000iyr cordoba, argentina
+t:17337917
+k:bella paloma ituzaingo|ituzaingo 238, x5000ijf cordoba, argentina
+t:38879167
+k:de todo cba|blvr. chacabuco 340, x5000 cordoba, argentina
+t:02037763
+k:optica san francisco|gral. alvear 343, x5000 cordoba, argentina
+t:17368444
+k:ejes traseros cordoba|severo vaccaro 1381, x5012 cordoba, argentina
+t:18608611
+k:mecanica gr s.r.l|alvarez condarco 1387, x5012 coc, cordoba, argentina
+t:16790491
+k:mola bazar & deco|x5000 cordoba, argentina
+t:18600794
+k:bazar - descartables - alquiler de vajilla jimax -|av. recta martinolli 5720, x5021hxt cordoba, argentina
+t:16152976
+k:feria bazar de ideas|av. recta martinolli 8679, x5021 cordoba, argentina
+t:15144811
+k:moda mundo|av. colon 649, x5000 epg, cordoba, argentina
+t:14228423
+k:leiza marretta indumentaria|congreso 5303, x5017 cordoba, argentina
+t:17553718
+k:tienda libano - talles reales|blvr. chacabuco 368, x5000ijm cordoba, argentina
+t:17479728
+k:simplemente carnes|rosario de sta. fe 1192, x5004 cordoba, argentina
+t:16489572
+k:carnes jbj|panamericano, av. juan b justo 4405, x5001gyj cordoba, argentina
+t:18194350
+k:carne nuestra|damian garat 2680, x5008aho cordoba, argentina
+t:17422892
+k:corfam - showroom principal|gavilan 1750, c1416 cdad. autonoma de buenos aires, argentina
+t:28392770
+k:gonhaus interior|anacreonte 2103, x5008 cordoba, argentina
+t:16526465
+k:grupo marron - muebles de diseno y hogar|castulo pena 522, x5220 jesus maria, cordoba, argentina
+t:25615042
+k:san honorato|25 de mayo 1208, x5004 cordoba, argentina
+t:15472619
+k:instituto ceba|rivera indarte 337, x5022 cordoba, argentina
+t:13591919
+k:club alas argentinas|maestro vidal 1100, x5000 cordoba, argentina
+t:16648536
+k:asociacion deportiva el ceibo|cochabamba 1248, x5004eoj cordoba, argentina
+t:15633550
+k:cooperativa de trabajo los pumas ltda.|9 de julio 68 1 piso - of 16, x5001coj cordoba, argentina
+t:16830016
