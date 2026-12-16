@@ -3985,3 +3985,95 @@ k:asociacion deportiva el ceibo|cochabamba 1248, x5004eoj cordoba, argentina
 t:15633550
 k:cooperativa de trabajo los pumas ltda.|9 de julio 68 1 piso - of 16, x5001coj cordoba, argentina
 t:16830016
+k:efesis|paseo libertad lugones, local 560, x5009dyj cordoba, argentina
+t:12320418
+k:zapateria|vicente barbieri 3070, x5008 cordoba, argentina
+t:13926059
+k:moda shop® [paseo libertad lugones]|damian garat 3255, x5008ahe cordoba, argentina
+t:16147515
+k:ferreteria issi providencia|el chaco 1019, x5000 cordoba, argentina
+t:16887273
+k:1983|diagonal ica 1485 esquina, chulume, 5012 cordoba, argentina
+t:17143637
+k:centro industriales panaderos y afines de cordoba|ibf, av. maipu 250 - loc. 12, x5000 cordoba, argentina
+t:16858211
+k:mezzaluna panaderia & cafe 🥐|av. las malvinas 1411, x5012aaf cordoba, argentina
+t:16412162
+k:lo de ninna cafe - cafeteria|la rioja 4350 terraforte 1 - local 2, x5000 cordoba, argentina
+t:17502700
+k:neus cafe|av. colon 3440, x5000 cordoba, argentina
+t:17372552
+k:azuquita|pedro de onate 81, x5002hwa cordoba, argentina
+t:16870511
+k:supermercado de la carne la mantequita|el chaco 1185, x5000 cordoba, argentina
+t:17608480
+k:secretos de campo|av. colon 1146, x5000 cordoba, argentina
+t:16210999
+k:taller mecanico "mecanica integral "|padre lozano 2849, x5010 cordoba, argentina
+t:16363592
+k:taller mecanico autos y camionetas - express|x5008hno, av. castro barros 1190, x5008 hno, cordoba, argentina
+t:12445827
+k:el leon cars service|esmeralda 2737, x5000 cordoba, argentina
+t:18028849
+k:taller mecanico m-ur-m|jose esteban echeverria 2657, x5011 cordoba, argentina
+t:16213606
+k:pee-wee's garage|av. pablo ricchieri 3296, x5000 cordoba, argentina
+t:17685015
+k:awa lavados|av. pablo ricchieri 3014, x5014fnh cordoba, argentina
+t:13201761
+k:lavautos loshermanos|int. ramon b. mestre, x5000 cordoba, argentina
+t:18747153
+k:lavadero de autos n.a|sta. elena, cordoba, cordoba, argentina
+t:17189078
+k:bacanal calzados|centro, tucuman 12, x5000jsb cordoba, argentina
+t:16658684
+k:trocca calzados|independencia 301, x5000iug cordoba, argentina
+t:16229653
+k:optica mayo|av. recta martinolli 8627, x5021 cordoba, argentina
+t:16762244
+k:optica navarro|av. saenz pena 444 loc 1, x5105ddd villa allende, cordoba, argentina
+t:17072452
+k:optica divisar - alta cordoba|juan a. sarachaga 742, x5000 cordoba, argentina
+t:15161455
+k:optica divisar - villa allende|avenida roque, av. saenz pena 106 local 2, x5105 villa allende, cordoba, argentina
+t:15645424
+k:flora love shop|dr. t. achaval rodriguez 215, x5000 cordoba, argentina
+t:15900274
+k:central mayorista|av. del trabajo 965, x5001 cordoba, argentina
+t:16794000
+k:m & n envases cordoba capital|republica de siria 528, x5001 cordoba, argentina
+t:12770096
+k:dolcezza panaderia|av. cornelio saavedra 3395 loc 2, x5008jbj cordoba, argentina
+t:16293955
+k:panale panaderia y cafeteria|dean funes 2802, x5003cvz x5003cvz, cordoba, argentina
+t:17583842
+k:bertoldi|montevideo 220, x5000 cordoba, argentina
+t:16871401
+k:corteza del chanar - cosmetica natural|ayacucho 486, x5000axc cordoba, argentina
+t:12766686
+k:perfumeria tiffas|belgrano 597, x5101 cordoba, argentina
+t:12480072
+k:gran carniceria el indio|olga orozco 3155, x5008 cordoba, argentina
+t:16712351
+k:carniceria don domingo|roberto cayol 3253, x5008adc cordoba, argentina
+t:17045920
+k:bella fruta y bella carne|roberto cayol 3295, x5008adc cordoba, argentina
+t:18006846
+k:peperina|buenaventura luna 4591, x5008aho cordoba, argentina
+t:17660505
+k:sol & luna|ricardo lopez cabrera 2610, x5014 cordoba, argentina
+t:16866270
+k:leion indumentaria|grrq+3c4, pablo alberto balustra, x5014 cordoba, argentina
+t:18068659
+k:perramus - local oficial en cordoba|9 de julio 481, x5000emi cordoba, argentina
+t:12310179
+k:berracos sport & casual|av. de mayo 1168, x5017 cordoba, argentina
+t:13076117
+k:reina hada peluqueria|quebrada de las rosas, av. colon 5749 local 2, x5003 dfc, cordoba, argentina
+t:18937321
+k:cristian peluquerias|la cordillera 4069 local 1, villa centenario, x5009ejf cordoba, argentina
+t:17299413
+k:taty peluqueria|paloma 712, x5003 cordoba, argentina
+t:16789574
+k:federacion de golf de la provincia de cordoba|av. padre luchesse km 4.5, x5105 villa allende, cordoba, argentina
+t:17625444
