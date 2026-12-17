@@ -4077,3 +4077,93 @@ k:taty peluqueria|paloma 712, x5003 cordoba, argentina
 t:16789574
 k:federacion de golf de la provincia de cordoba|av. padre luchesse km 4.5, x5105 villa allende, cordoba, argentina
 t:17625444
+k:comidas q rico|zonda 1721, x5017 cordoba, argentina
+t:16347080
+k:juan panadero|inaudi, tte. mario h. nivoli 308 departamento 3, x5016jph cordoba, argentina
+t:16222179
+k:la carniceria alta cba|justo jose de urquiza 2204, x5001ftl x5001ftl, cordoba, argentina
+t:18601679
+k:carnes "jr" productos de calidad"|mariano fragueiro 2601, x5001gcs cordoba, argentina
+t:17281441
+k:carnes san francisco - carniceria|5000, tucuman 2254, cordoba, argentina
+t:18170037
+k:bma auto spa|la cordillera 3719, x5000 cordoba, argentina
+t:16752326
+k:farmacia gspharma|mauricio yadarola 486, x5001xcj cordoba, argentina
+t:17560207
+k:farmacia juan b justo|av. juan b justo 3428, x5000 cordoba, argentina
+t:17675400
+k:farmacia farmacrece|av. juan b justo 2359, x5001gxb cordoba, argentina
+t:17549983
+k:farmacia martin tschopp|x5001gxs, av. juan b justo 2720, x5001gxs cordoba, argentina
+t:16692617
+k:dietetica - almacen natural el molino|dean funes 1032, x5000 cordoba, argentina
+t:13458230
+k:sinergia. centro de pilates en reformers|al frente del colegio sagrado corazon, obispo iribarne 159, x5200 dean funes, cordoba, argentina
+t:13208509
+k:restaurante sabores de amor|monserrat 2107, 5000 cordoba, argentina
+t:17393072
+k:la minuteria | restaurante en zona sur cordoba capital|av. cdad. de valparaiso 4301, x5016fhh cordoba, argentina
+t:15938277
+k:pasta & pizza|av. madrid 2106, x5014 cordoba, argentina
+t:16504028
+k:parripollo d’zero|revolucion de mayo 1560 local 6, crisol sur, x5014knr cordoba, argentina
+t:17111730
+k:libreria pastel|isla verde 2072, x5017 cordoba, argentina
+t:18064315
+k:dietetica fuente de vida|hector alvarez igarzabal 1227, x5009 cordoba, argentina
+t:16020425
+k:green house - almacen saludable|mariano larra 3613, x5000 cordoba, argentina
+t:16768661
+k:come sanito|menendez pidal 3612, x5009hsg x5009hsg, cordoba, argentina
+t:16899853
+k:siciliana pasticceria & pannini|av. monsenor pablo cabrera 1887, x5008 cordoba, argentina
+t:16131137
+k:franceschini [villa cabrera]|jose antonio de goyechea 2851, x5008 cordoba, argentina
+t:18753841
+k:dietetica vida natural|av. pablo ricchieri 3210, x5014 cordoba, argentina
+t:16175841
+k:pura vida dietetica|x5000iie, blvr. chacabuco 439, x5000iie cordoba, argentina
+t:17733427
+k:jengi – mercado consciente|obispo salguero 470, x5000 cordoba, argentina
+t:17917838
+k:molino de piedra|bv elias yofre 1161 ofi a, x5016bve cordoba, argentina
+t:16135335
+k:panaderia pandoro|observatorio, av. j. m. de pueyrredon 1360, x5000bsx cordoba, argentina
+t:18816714
+k:migas y cafe|misiones 715, x5000nfo cordoba, argentina
+t:13216812
+k:panaderia dos semillas|mariano moreno 986, x5000 cordoba, argentina
+t:16519975
+k:santi fca de empanadas|los pinos 3354, x5011 fel, cordoba, argentina
+t:17697045
+k:dona encarnacion|zarate 2408, x5009 cordoba, argentina
+t:17658787
+k:rotiseria mari|juan del risco y alvarado 3568, x5014 cordoba, argentina
+t:17168463
+k:pizzeria matienzo|av. rufino varela ortiz 3044, x5011 cordoba, argentina
+t:18071592
+k:grandes carnicerias guerino|av. pablo ricchieri 2755, x5014 cordoba, argentina
+t:16066257
+k:carnes necochea|necochea 2763, x5000 cordoba, argentina
+t:17443050
+k:la esquina carnes y verduras|mateo luque 1194, x5000 cordoba, argentina
+t:12155264
+k:gema bazar y deco|av. tronador 2451, x5000 cordoba, argentina
+t:18630633
+k:optica figuerson|jose antonio de sucre 119, x5000 jwc, cordoba, argentina
+t:16361592
+k:eduardo elvira optica|dean funes 401, x5000 cordoba, argentina
+t:17652373
+k:soler optica|dean funes 517, x5000 cordoba, argentina
+t:16525289
+k:centro optico caseros|rosario de sta. fe 1167, x5000 cordoba, argentina
+t:16339000
+k:armando panes|manuel baigorria 968, x5016 cordoba, argentina
+t:15604469
+k:la lihue panaderia velez|av. velez sarsfield 306, x5000 cordoba, argentina
+t:13807346
+k:panaderia & cafe|naciones unidas 283, x5016kee cordoba, argentina
+t:16085349
+k:catalana|av. velez sarsfield 3005, x5016gdb cordoba, argentina
+t:17339300
