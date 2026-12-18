@@ -4167,3 +4167,93 @@ k:panaderia & cafe|naciones unidas 283, x5016kee cordoba, argentina
 t:16085349
 k:catalana|av. velez sarsfield 3005, x5016gdb cordoba, argentina
 t:17339300
+k:andrea franceschini - lo postigli velez|av. velez sarsfield 1358, x5000 cordoba, argentina
+t:15291553
+k:malcoba cheesecakes|
+t:17030860
+k:pintureria en cordoba - pintecord|av. fuerza aerea argentina 1700, x5009 cordoba, argentina
+t:16522810
+k:pintureria plenomax|julio a. roca 453, x5011 cordoba, argentina
+t:15525051
+k:comedor el empalme|empalme, rn12 km 64, e3132xaa el pingo, entre rios, argentina
+t:34754313
+k:mixtura marino|x5014 cordoba, argentina
+t:16868139
+k:aimfit - fitness center -|hipolito yrigoyen 43, x5105 villa allende, cordoba, argentina
+t:16826691
+k:nv fitness|av. goycoechea 1556, x5105 villa allende, cordoba, argentina
+t:17896431
+k:atletix gym|la paz 74, x5149 saldan, cordoba, argentina
+t:16317846
+k:so.fit boutique gym|av. recta martinolli 8679, x5021 cordoba, argentina
+t:13783887
+k:bigmotti|av. pablo ricchieri 3109, x5014 cordoba, argentina
+t:17583600
+k:volcan azul libros y refugio cultural|independencia 1247, x5000 cordoba, argentina
+t:17571656
+k:libreria jardin|av. pablo ricchieri 2936, x5000 cordoba, argentina
+t:17367999
+k:en un lugar de la mancha|catamarca 1131, x5000boe x5000boe, cordoba, argentina
+t:13414899
+k:stock center|av. colon 4294, x5003 cordoba, argentina
+t:49757831
+k:ortopedia intermed|av. colon 4233, x5003 cordoba, argentina
+t:18156107
+k:oficinas mkf|juan garcia martinez 136, x5000 cordoba, argentina
+t:13463551
+k:los canas calzados|icano 5452, cordoba, argentina
+t:12286833
+k:la pastelier|bv elias yofre 1243, x5014 cordoba, argentina
+t:17062887
+k:casita de pan|jardin, av. cdad. de valparaiso 3229, x5016fgf cordoba, argentina
+t:17153987
+k:mocafe panaderia|av. pablo ricchieri 3045 jardin, x5014opm cordoba, argentina
+t:17442951
+k:andrea franceschini 1995 - el original - unica sucursal oficial bo jardin|av. pablo ricchieri 3112, x5000 cordoba, argentina
+t:18518756
+k:dormi sueno|av. fuerza aerea argentina 2420, x5010 cordoba, argentina
+t:18178825
+k:tito muebles|av. fuerza aerea argentina 2631, x5010 cordoba, argentina
+t:13285197
+k:home y deco|arturo m. bas 1085, x5000 cordoba, argentina
+t:13729008
+k:kiosco virtual|puvr adrian escobar 3538, x5016 cordoba, argentina
+t:17453629
+k:osadia|vilches y montoya 2969, x5012 cordoba, argentina
+t:16500920
+k:numia moda|av. las malvinas 2789, x5012 cordoba, argentina
+t:18107753
+k:amarty yofre norte|adolfo alsina 1954, x5012 cordoba, argentina
+t:18584018
+k:peligro outlet - yofre|tomas de archondo 2992, x5000 cordoba, argentina
+t:15109480
+k:tierra de mascotas veterinaria|av. elpidio gonzalez 2070, x5000 cordoba, argentina
+t:16803851
+k:cova vet – veterinaria y petshop (ex cegazoo)|dr. f. garzon maceda 66, x5003gdb cordoba, argentina
+t:16434398
+k:clinica veterinaria enivet|av. emilio caraffa 2686, x5008 cordoba, argentina
+t:16655361
+k:posta de campo - boulevares|blvd. de los alemanes 5891 local 4, x5000 cordoba, argentina
+t:18138781
+k:comidas caseras claudia!|blvd. de los alemanes centro, x5022 cordoba, argentina
+t:13717852
+k:el gran vidrio|av. la voz del interior 6608, x5008 cordoba, argentina
+t:18157156
+k:goodburg rotiseria|de los lombardos 6757, x5003 cordoba, argentina
+t:18603352
+k:el chino. rotiseria y comedor|av. velez sarsfield 383, x5000jjd cordoba, argentina
+t:48588284
+k:"pepe luis"|av. marcelo t. de alvear, x5000 cordoba, argentina
+t:17113087
+k:color custom|5000, abad e illana 0068, cordoba, argentina
+t:13611217
+k:taller mecanico moyano|cjal. cabiche 661, x5000 cordoba, argentina
+t:16891975
+k:taller mecanico servicecar|salta 386, x5000ihh cordoba, argentina
+t:17179243
+k:taller el duo mecanico|cjal. cabiche 661, x5019czr cordoba, argentina
+t:16540707
+k:mecanica onur- cordoba/ alta cba|pje. angel pacheco 317, x5001bjg cordoba, argentina
+t:15924358
+k:dix|padre luis monti, x5013ala cordoba, argentina
+t:17699650
